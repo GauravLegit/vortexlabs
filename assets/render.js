@@ -198,11 +198,11 @@ ${visible(c.faq).length ? `<section id="questions" class="wrap band">
     </div>
   </div>
   ${p.cover ? `<div class="project-cover">${img({ src: p.cover }, p.title)}</div>` : ''}
-  ${photos.length ? `<h2>Screenshots</h2>
+  ${photos.length ? `<h2>Pictures</h2>
   <div class="shots">
-    ${photos.map((x, i) => `<figure${i >= FIRST_PHOTOS ? ' class="more" hidden' : ''}><a href="${path(x.src)}" data-view data-cap="${esc(x.caption)}">${img(x, x.caption || `${p.title}, screenshot ${i + 1}`, ' loading="lazy"')}</a>${x.caption ? `<figcaption>${esc(x.caption)}</figcaption>` : ''}</figure>`).join('\n    ')}
+    ${photos.map((x, i) => `<figure${i >= FIRST_PHOTOS ? ' class="more" hidden' : ''}><a href="${path(x.src)}" data-view data-cap="${esc(x.caption)}">${img(x, x.caption || `${p.title}, picture ${i + 1}`, ' loading="lazy"')}</a>${x.caption ? `<figcaption>${esc(x.caption)}</figcaption>` : ''}</figure>`).join('\n    ')}
   </div>
-  ${photos.length > FIRST_PHOTOS ? `<p class="actions"><button type="button" class="btn btn-plain" data-more>Show all ${photos.length} screenshots</button></p>` : ''}` : ''}
+  ${photos.length > FIRST_PHOTOS ? `<p class="actions"><button type="button" class="btn btn-plain" data-more>Show all ${photos.length} pictures</button></p>` : ''}` : ''}
   ${next ? `<p class="next">Next project: <a href="/${esc(next.id)}">${esc(next.title)}</a></p>` : ''}
 </article>`;
     return shell(c, { title: `${p.title} | ${c.site.name}`, description: p.summary, url: '/' + p.id, image: p.cover || (photos[0] || {}).src, body });

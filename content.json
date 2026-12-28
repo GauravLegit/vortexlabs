@@ -1042,9 +1042,45 @@
       "visibility": "public",
       "links": [],
       "summary": "Players put an item on someone's head, and whoever kills them gets it.",
-      "description": "Hold any item, type one command, and it becomes a reward on another player's head. The board shows everyone with a bounty and what they are worth. No economy plugin is needed.\n\nHunters can track their target for a minute, and the target gets a warning. Rewards nobody claims go back to their owner after 14 days.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "description": "Hold any item, type one command, and it becomes a reward on another player's head. The board shows everyone with a bounty and what they are worth. No economy plugin is needed.\n\nHunters can track their target for a minute, and the target gets a warning. Rewards nobody claims go back to their owner after 14 days.\n\nThis is my own project, not client work. The game pictures are rendered from my test server while the plugin was running, with sample players.",
       "cover": "media/bounties/cover.webp",
       "photos": [
+        {
+          "src": "media/bounties/g01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Two players put a bounty on someone, test server"
+        },
+        {
+          "src": "media/bounties/g02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The bounty board, test server"
+        },
+        {
+          "src": "media/bounties/g03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "What the hunter will get, test server"
+        },
+        {
+          "src": "media/bounties/g04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Tracking the target, test server"
+        },
+        {
+          "src": "media/bounties/g05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The hunter catches up, test server"
+        },
+        {
+          "src": "media/bounties/g06.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The reward is collected, test server"
+        },
         {
           "src": "media/bounties/01.webp",
           "w": 1600,
@@ -1069,9 +1105,45 @@
       "visibility": "public",
       "links": [],
       "summary": "A seven-day reward menu that keeps count of the streak.",
-      "description": "Players open one menu and claim one reward a day. A reward can be items, experience or any command, so it also works with ranks and other plugins.\n\nThe server owner chooses the time zone, the rewards, and whether missing a day starts the streak again.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "description": "Players open one menu and claim one reward a day. A reward can be items, experience or any command, so it also works with ranks and other plugins.\n\nThe server owner chooses the time zone, the rewards, and whether missing a day starts the streak again.\n\nThis is my own project, not client work. The game pictures are rendered from my test server while the plugin was running, with sample players.",
       "cover": "media/daily-rewards/cover.webp",
       "photos": [
+        {
+          "src": "media/daily-rewards/g01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Day 1 is ready, test server"
+        },
+        {
+          "src": "media/daily-rewards/g02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "After claiming day 1, test server"
+        },
+        {
+          "src": "media/daily-rewards/g03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The message in chat, test server"
+        },
+        {
+          "src": "media/daily-rewards/g04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Day 5 of a streak, test server"
+        },
+        {
+          "src": "media/daily-rewards/g05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Day 7, the big reward, test server"
+        },
+        {
+          "src": "media/daily-rewards/g06.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "A full week done, test server"
+        },
         {
           "src": "media/daily-rewards/01.webp",
           "w": 1600,
@@ -1090,9 +1162,57 @@
       "visibility": "public",
       "links": [],
       "summary": "One against one fights with the same kit, and players keep their own items.",
-      "description": "A player sends a challenge, the other clicks Accept, and both start in an arena with the same kit. Nobody else can hit them, and kit items can not leave the arena.\n\nTheir own items are stored on disk before the fight and come back afterwards. I tested that by crashing the server in the middle of a duel.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "description": "A player sends a challenge, the other clicks Accept, and both start in an arena with the same kit. Nobody else can hit them, and kit items can not leave the arena.\n\nTheir own items are stored on disk before the fight and come back afterwards. I tested that by crashing the server in the middle of a duel.\n\nThis is my own project, not client work. The game pictures are rendered from my test server while the plugin was running, with sample players.",
       "cover": "media/duels/cover.webp",
       "photos": [
+        {
+          "src": "media/duels/g01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The test arena"
+        },
+        {
+          "src": "media/duels/g02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "A challenge in chat, test server"
+        },
+        {
+          "src": "media/duels/g03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The countdown, test server"
+        },
+        {
+          "src": "media/duels/g04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The fight starts, test server"
+        },
+        {
+          "src": "media/duels/g05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Both players get the same kit, test server"
+        },
+        {
+          "src": "media/duels/g06.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Seen by one of the fighters, test server"
+        },
+        {
+          "src": "media/duels/g07.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The winner, test server"
+        },
+        {
+          "src": "media/duels/g08.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Wins and losses, test server"
+        },
         {
           "src": "media/duels/01.webp",
           "w": 1600,
@@ -1111,9 +1231,45 @@
       "visibility": "public",
       "links": [],
       "summary": "Crates with keys, a spinning menu and the real chance of every prize.",
-      "description": "Any block can be a crate. Right click with a key to spin, or left click to see the exact chance of every prize first.\n\nIf a player closes the menu early or leaves, they still get what they won. Renamed items do not work as keys.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "description": "Any block can be a crate. Right click with a key to spin, or left click to see the exact chance of every prize first.\n\nIf a player closes the menu early or leaves, they still get what they won. Renamed items do not work as keys.\n\nThis is my own project, not client work. The game pictures are rendered from my test server while the plugin was running, with sample players.",
       "cover": "media/crates/cover.webp",
       "photos": [
+        {
+          "src": "media/crates/g01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "A crate in the test hall, test server"
+        },
+        {
+          "src": "media/crates/g02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Without a key, test server"
+        },
+        {
+          "src": "media/crates/g03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The chance of every prize, test server"
+        },
+        {
+          "src": "media/crates/g04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The spin, test server"
+        },
+        {
+          "src": "media/crates/g05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Where it stopped, test server"
+        },
+        {
+          "src": "media/crates/g06.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The prize, test server"
+        },
         {
           "src": "media/crates/01.webp",
           "w": 1600,
@@ -1138,9 +1294,51 @@
       "visibility": "public",
       "links": [],
       "summary": "A boss on a timer with three phases, a damage ranking and loot.",
-      "description": "The boss appears by itself every few hours. At two points in the fight it gets stronger and calls helpers, and in the last phase it slams the ground.\n\nEveryone who did enough damage gets a reward, and the top three get the best ones. Health, size, timing and loot are all in one config file.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "description": "The boss appears by itself every few hours. At two points in the fight it gets stronger and calls helpers, and in the last phase it slams the ground.\n\nEveryone who did enough damage gets a reward, and the top three get the best ones. Health, size, timing and loot are all in one config file.\n\nThis is my own project, not client work. The game pictures are rendered from my test server while the plugin was running, with sample players.",
       "cover": "media/boss-fights/cover.webp",
       "photos": [
+        {
+          "src": "media/boss-fights/g01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Waiting for the boss, test server"
+        },
+        {
+          "src": "media/boss-fights/g02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The boss appears, test server"
+        },
+        {
+          "src": "media/boss-fights/g03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The Hollow King, test server"
+        },
+        {
+          "src": "media/boss-fights/g04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Phase 1, test server"
+        },
+        {
+          "src": "media/boss-fights/g05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Phase 2, with helpers, test server"
+        },
+        {
+          "src": "media/boss-fights/g06.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Phase 3, test server"
+        },
+        {
+          "src": "media/boss-fights/g07.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The damage ranking, test server"
+        },
         {
           "src": "media/boss-fights/01.webp",
           "w": 1600,
@@ -1159,9 +1357,51 @@
       "visibility": "public",
       "links": [],
       "summary": "Private support tickets, with every conversation saved.",
-      "description": "People choose a topic, write what they need and get a private channel with the staff team. Staff can claim a ticket so two people do not answer the same one.\n\nWhen it closes, the whole conversation is saved as one file for the staff log, and the user gets a copy.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "description": "People choose a topic, write what they need and get a private channel with the staff team. Staff can claim a ticket so two people do not answer the same one.\n\nWhen it closes, the whole conversation is saved as one file for the staff log, and the user gets a copy.\n\nThis is my own project, not client work. The pictures are drawn from the bot's real messages, with sample names.",
       "cover": "media/ticket-bot/cover.webp",
       "photos": [
+        {
+          "src": "media/ticket-bot/g01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The panel in a support channel, preview"
+        },
+        {
+          "src": "media/ticket-bot/g02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The person writes what they need, preview"
+        },
+        {
+          "src": "media/ticket-bot/g03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The private ticket, preview"
+        },
+        {
+          "src": "media/ticket-bot/g04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Closing asks first, preview"
+        },
+        {
+          "src": "media/ticket-bot/g05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The staff log, preview"
+        },
+        {
+          "src": "media/ticket-bot/g06.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The saved conversation, preview"
+        },
+        {
+          "src": "media/ticket-bot/g07.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The copy in private messages, preview"
+        },
         {
           "src": "media/ticket-bot/01.webp",
           "w": 1600,
@@ -1192,9 +1432,51 @@
       "visibility": "public",
       "links": [],
       "summary": "A form for people who want to join the team, and two buttons for staff.",
-      "description": "Applicants answer five questions inside Discord. Staff see the answers in a private channel and press Accept or Deny.\n\nThe bot gives the role, tells the person, and stops them from applying again too soon.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "description": "Applicants answer five questions inside Discord. Staff see the answers in a private channel and press Accept or Deny.\n\nThe bot gives the role, tells the person, and stops them from applying again too soon.\n\nThis is my own project, not client work. The pictures are drawn from the bot's real messages, with sample names.",
       "cover": "media/application-bot/cover.webp",
       "photos": [
+        {
+          "src": "media/application-bot/g01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The panel in a channel, preview"
+        },
+        {
+          "src": "media/application-bot/g02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "After sending the form, preview"
+        },
+        {
+          "src": "media/application-bot/g03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "A new application for staff, preview"
+        },
+        {
+          "src": "media/application-bot/g04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Staff can write a reason, preview"
+        },
+        {
+          "src": "media/application-bot/g05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "A denied application, preview"
+        },
+        {
+          "src": "media/application-bot/g06.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The answer in private messages, preview"
+        },
+        {
+          "src": "media/application-bot/g07.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Applying again too soon, preview"
+        },
         {
           "src": "media/application-bot/01.webp",
           "w": 1600,
@@ -1231,9 +1513,45 @@
       "visibility": "public",
       "links": [],
       "summary": "Giveaways with a join button, a fair draw and rerolls.",
-      "description": "Start a giveaway with a prize, a time and a number of winners. People join with one button and can leave again.\n\nEveryone has the same chance, giveaways can be limited to one role, and they still end on time if the bot restarts.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "description": "Start a giveaway with a prize, a time and a number of winners. People join with one button and can leave again.\n\nEveryone has the same chance, giveaways can be limited to one role, and they still end on time if the bot restarts.\n\nThis is my own project, not client work. The pictures are drawn from the bot's real messages, with sample names.",
       "cover": "media/giveaway-bot/cover.webp",
       "photos": [
+        {
+          "src": "media/giveaway-bot/g01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Starting a giveaway, preview"
+        },
+        {
+          "src": "media/giveaway-bot/g02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "After pressing Join, preview"
+        },
+        {
+          "src": "media/giveaway-bot/g03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "A giveaway for one role, preview"
+        },
+        {
+          "src": "media/giveaway-bot/g04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The winners, preview"
+        },
+        {
+          "src": "media/giveaway-bot/g05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Drawing a new winner, preview"
+        },
+        {
+          "src": "media/giveaway-bot/g06.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "On a phone, preview"
+        },
         {
           "src": "media/giveaway-bot/01.webp",
           "w": 1600,
@@ -1258,9 +1576,33 @@
       "visibility": "public",
       "links": [],
       "summary": "Shows who invited each new member and keeps a ranking.",
-      "description": "Every join message says who sent the invite. People who leave again and brand new accounts are not counted, so the ranking is harder to cheat.\n\nMembers can check their own number and see the top ten.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "description": "Every join message says who sent the invite. People who leave again and brand new accounts are not counted, so the ranking is harder to cheat.\n\nMembers can check their own number and see the top ten.\n\nThis is my own project, not client work. The pictures are drawn from the bot's real messages, with sample names.",
       "cover": "media/invite-tracker/cover.webp",
       "photos": [
+        {
+          "src": "media/invite-tracker/g01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The welcome channel, preview"
+        },
+        {
+          "src": "media/invite-tracker/g02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Checking an invite count, preview"
+        },
+        {
+          "src": "media/invite-tracker/g03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The ranking, preview"
+        },
+        {
+          "src": "media/invite-tracker/g04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "On a phone, preview"
+        },
         {
           "src": "media/invite-tracker/01.webp",
           "w": 1600,
@@ -1285,9 +1627,39 @@
       "visibility": "public",
       "links": [],
       "summary": "A Discord message that always shows if your Minecraft server is online.",
-      "description": "It shows how many people are playing, their names, the version and the most players that day. The message updates by itself.\n\nIf the server stops answering twice in a row, the bot tells your staff, and again when it is back.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "description": "It shows how many people are playing, their names, the version and the most players that day. The message updates by itself.\n\nIf the server stops answering twice in a row, the bot tells your staff, and again when it is back.\n\nThis is my own project, not client work. The pictures are drawn from the bot's real messages, with sample names.",
       "cover": "media/server-status-bot/cover.webp",
       "photos": [
+        {
+          "src": "media/server-status-bot/g01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The status channel, preview"
+        },
+        {
+          "src": "media/server-status-bot/g02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "When the server is down, preview"
+        },
+        {
+          "src": "media/server-status-bot/g03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Alerts for staff, preview"
+        },
+        {
+          "src": "media/server-status-bot/g04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Asking with a command, preview"
+        },
+        {
+          "src": "media/server-status-bot/g05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "On a phone, preview"
+        },
         {
           "src": "media/server-status-bot/01.webp",
           "w": 1600,
