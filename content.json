@@ -1032,6 +1032,276 @@
       "hidden": false,
       "visibility": "public",
       "links": []
+    },
+    {
+      "id": "bounties",
+      "title": "Bounties",
+      "type": "Plugin",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Players put an item on someone's head, and whoever kills them gets it.",
+      "description": "Hold any item, type one command, and it becomes a reward on another player's head. The board shows everyone with a bounty and what they are worth. No economy plugin is needed.\n\nHunters can track their target for a minute, and the target gets a warning. Rewards nobody claims go back to their owner after 14 days.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "cover": "media/bounties/cover.webp",
+      "photos": [
+        {
+          "src": "media/bounties/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Bounty board, menu preview"
+        },
+        {
+          "src": "media/bounties/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Rewards for one player, menu preview"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "daily-rewards",
+      "title": "Daily rewards",
+      "type": "Plugin",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A seven-day reward menu that keeps count of the streak.",
+      "description": "Players open one menu and claim one reward a day. A reward can be items, experience or any command, so it also works with ranks and other plugins.\n\nThe server owner chooses the time zone, the rewards, and whether missing a day starts the streak again.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "cover": "media/daily-rewards/cover.webp",
+      "photos": [
+        {
+          "src": "media/daily-rewards/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Daily rewards, menu preview"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "duels",
+      "title": "Duels",
+      "type": "Plugin",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "One against one fights with the same kit, and players keep their own items.",
+      "description": "A player sends a challenge, the other clicks Accept, and both start in an arena with the same kit. Nobody else can hit them, and kit items can not leave the arena.\n\nTheir own items are stored on disk before the fight and come back afterwards. I tested that by crashing the server in the middle of a duel.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "cover": "media/duels/cover.webp",
+      "photos": [
+        {
+          "src": "media/duels/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Challenge and result, chat preview"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "crates",
+      "title": "Crates",
+      "type": "Plugin",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Crates with keys, a spinning menu and the real chance of every prize.",
+      "description": "Any block can be a crate. Right click with a key to spin, or left click to see the exact chance of every prize first.\n\nIf a player closes the menu early or leaves, they still get what they won. Renamed items do not work as keys.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "cover": "media/crates/cover.webp",
+      "photos": [
+        {
+          "src": "media/crates/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Chances, menu preview"
+        },
+        {
+          "src": "media/crates/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The spin, menu preview"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "boss-fights",
+      "title": "Boss fights",
+      "type": "Plugin",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A boss on a timer with three phases, a damage ranking and loot.",
+      "description": "The boss appears by itself every few hours. At two points in the fight it gets stronger and calls helpers, and in the last phase it slams the ground.\n\nEveryone who did enough damage gets a reward, and the top three get the best ones. Health, size, timing and loot are all in one config file.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "cover": "media/boss-fights/cover.webp",
+      "photos": [
+        {
+          "src": "media/boss-fights/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Boss bar and ranking, preview"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "ticket-bot",
+      "title": "Ticket bot",
+      "type": "Discord bot",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Private support tickets, with every conversation saved.",
+      "description": "People choose a topic, write what they need and get a private channel with the staff team. Staff can claim a ticket so two people do not answer the same one.\n\nWhen it closes, the whole conversation is saved as one file for the staff log, and the user gets a copy.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "cover": "media/ticket-bot/cover.webp",
+      "photos": [
+        {
+          "src": "media/ticket-bot/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Ticket panel, preview"
+        },
+        {
+          "src": "media/ticket-bot/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "A new ticket, preview"
+        },
+        {
+          "src": "media/ticket-bot/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "A claimed ticket, preview"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "application-bot",
+      "title": "Staff application bot",
+      "type": "Discord bot",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A form for people who want to join the team, and two buttons for staff.",
+      "description": "Applicants answer five questions inside Discord. Staff see the answers in a private channel and press Accept or Deny.\n\nThe bot gives the role, tells the person, and stops them from applying again too soon.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "cover": "media/application-bot/cover.webp",
+      "photos": [
+        {
+          "src": "media/application-bot/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Application panel, preview"
+        },
+        {
+          "src": "media/application-bot/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The form, preview"
+        },
+        {
+          "src": "media/application-bot/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "What staff see, preview"
+        },
+        {
+          "src": "media/application-bot/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "After accepting, preview"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "giveaway-bot",
+      "title": "Giveaway bot",
+      "type": "Discord bot",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Giveaways with a join button, a fair draw and rerolls.",
+      "description": "Start a giveaway with a prize, a time and a number of winners. People join with one button and can leave again.\n\nEveryone has the same chance, giveaways can be limited to one role, and they still end on time if the bot restarts.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "cover": "media/giveaway-bot/cover.webp",
+      "photos": [
+        {
+          "src": "media/giveaway-bot/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "A running giveaway, preview"
+        },
+        {
+          "src": "media/giveaway-bot/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "After the draw, preview"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "invite-tracker",
+      "title": "Invite tracker",
+      "type": "Discord bot",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Shows who invited each new member and keeps a ranking.",
+      "description": "Every join message says who sent the invite. People who leave again and brand new accounts are not counted, so the ranking is harder to cheat.\n\nMembers can check their own number and see the top ten.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "cover": "media/invite-tracker/cover.webp",
+      "photos": [
+        {
+          "src": "media/invite-tracker/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Join messages, preview"
+        },
+        {
+          "src": "media/invite-tracker/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Ranking, preview"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "server-status-bot",
+      "title": "Server status bot",
+      "type": "Discord bot",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A Discord message that always shows if your Minecraft server is online.",
+      "description": "It shows how many people are playing, their names, the version and the most players that day. The message updates by itself.\n\nIf the server stops answering twice in a row, the bot tells your staff, and again when it is back.\n\nThis is my own project, not client work. The pictures are previews with sample names.",
+      "cover": "media/server-status-bot/cover.webp",
+      "photos": [
+        {
+          "src": "media/server-status-bot/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Server online, preview"
+        },
+        {
+          "src": "media/server-status-bot/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Server offline, preview"
+        }
+      ],
+      "hidden": false
     }
   ],
   "services": [
