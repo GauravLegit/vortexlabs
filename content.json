@@ -1,0 +1,1177 @@
+{
+  "site": {
+    "name": "VortexLabs",
+    "title": "VortexLabs: Minecraft servers, plugins and Discord bots",
+    "description": "Gaurav builds custom Minecraft servers, plugins and Discord bots. See real projects, screenshots and client reviews.",
+    "heading": "Minecraft servers, plugins and Discord bots, built for your community.",
+    "intro": "I'm Gaurav. I run VortexLabs from India and make custom work for server owners. Everything in these pictures is from a real project.",
+    "photos": [
+      {
+        "src": "media/runeforged/10.webp",
+        "w": 1600,
+        "h": 817,
+        "caption": "Spawn castle, RuneForged Survival"
+      },
+      {
+        "src": "media/runeforged/06.webp",
+        "w": 1600,
+        "h": 712,
+        "caption": "The market, RuneForged Survival"
+      },
+      {
+        "src": "media/runeforged/32.webp",
+        "w": 1600,
+        "h": 823,
+        "caption": "The Oracle, where players vote"
+      },
+      {
+        "src": "media/runeforged/18.webp",
+        "w": 1600,
+        "h": 968,
+        "caption": "The crate altar"
+      },
+      {
+        "src": "media/runeforged/31.webp",
+        "w": 1600,
+        "h": 965,
+        "caption": "The whole spawn island"
+      },
+      {
+        "src": "media/runeforged/34.webp",
+        "w": 1600,
+        "h": 816,
+        "caption": "A player ignites a star during the vote event"
+      },
+      {
+        "src": "media/runeforged/27.webp",
+        "w": 690,
+        "h": 498,
+        "caption": "Market menu"
+      },
+      {
+        "src": "media/runeforgedvote/12.webp",
+        "w": 842,
+        "h": 643,
+        "caption": "One of around 40 craftable items"
+      },
+      {
+        "src": "media/runeforgedrunes/21.webp",
+        "w": 998,
+        "h": 503,
+        "caption": "A rune from RuneForgedRunes"
+      }
+    ],
+    "servicesNote": "Most Minecraft jobs cost between $25 and $500 and take 3 to 14 days. You get a price before any work starts."
+  },
+  "contact": {
+    "heading": "Tell me what you want to build",
+    "text": "Send me your idea, your Minecraft version and a rough budget. If I'm not the right person for it, I'll say so.",
+    "discordInvite": "https://discord.gg/ckJHr36Bet",
+    "discordName": "vortexlabs",
+    "email": "",
+    "builtbybit": ""
+  },
+  "projects": [
+    {
+      "id": "runeforged",
+      "title": "RuneForged Survival",
+      "type": "Server setup",
+      "version": "Minecraft 1.21.4+",
+      "status": "",
+      "summary": "A magic survival server with its own spawn, economy, crates and 13 custom plugins.",
+      "description": "Players start on a floating island with a castle, a market and an altar for crates. The market has NPCs for the bank, the auction house, quests, runes and potions, and every one of them opens its own menu.\n\nThe server runs on two currencies, a bank that pays interest, player leaderboards and a vote event that the whole server takes part in. Thirteen custom plugins tie it together, including the rune and voting plugins shown on this site.",
+      "cover": "media/runeforged/cover.webp",
+      "photos": [
+        {
+          "src": "media/runeforged/01.webp",
+          "w": 784,
+          "h": 752,
+          "caption": "Market square signs"
+        },
+        {
+          "src": "media/runeforged/02.webp",
+          "w": 1538,
+          "h": 990,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/03.webp",
+          "w": 1600,
+          "h": 976,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/04.webp",
+          "w": 880,
+          "h": 838,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/05.webp",
+          "w": 962,
+          "h": 818,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/06.webp",
+          "w": 1600,
+          "h": 712,
+          "caption": "The market, with auction, quest and rune NPCs"
+        },
+        {
+          "src": "media/runeforged/07.webp",
+          "w": 1600,
+          "h": 768,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/08.webp",
+          "w": 686,
+          "h": 286,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/09.webp",
+          "w": 688,
+          "h": 280,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/10.webp",
+          "w": 1600,
+          "h": 817,
+          "caption": "The spawn castle"
+        },
+        {
+          "src": "media/runeforged/11.webp",
+          "w": 970,
+          "h": 970,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/12.webp",
+          "w": 642,
+          "h": 676,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/13.webp",
+          "w": 452,
+          "h": 430,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/14.webp",
+          "w": 878,
+          "h": 696,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/15.webp",
+          "w": 502,
+          "h": 586,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/16.webp",
+          "w": 528,
+          "h": 536,
+          "caption": "Scoreboard"
+        },
+        {
+          "src": "media/runeforged/17.webp",
+          "w": 826,
+          "h": 94,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/18.webp",
+          "w": 1600,
+          "h": 968,
+          "caption": "The crate altar"
+        },
+        {
+          "src": "media/runeforged/19.webp",
+          "w": 494,
+          "h": 140,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/20.webp",
+          "w": 686,
+          "h": 290,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/21.webp",
+          "w": 1106,
+          "h": 1236,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/22.webp",
+          "w": 1600,
+          "h": 822,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/23.webp",
+          "w": 1600,
+          "h": 821,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/24.webp",
+          "w": 1514,
+          "h": 1134,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/25.webp",
+          "w": 1154,
+          "h": 1060,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/26.webp",
+          "w": 1310,
+          "h": 986,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/27.webp",
+          "w": 690,
+          "h": 498,
+          "caption": "Market menu"
+        },
+        {
+          "src": "media/runeforged/28.webp",
+          "w": 690,
+          "h": 428,
+          "caption": "Treasury menu"
+        },
+        {
+          "src": "media/runeforged/29.webp",
+          "w": 688,
+          "h": 352,
+          "caption": "Auction house"
+        },
+        {
+          "src": "media/runeforged/30.webp",
+          "w": 700,
+          "h": 420,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/31.webp",
+          "w": 1600,
+          "h": 965,
+          "caption": "The whole spawn island"
+        },
+        {
+          "src": "media/runeforged/32.webp",
+          "w": 1600,
+          "h": 823,
+          "caption": "The Oracle, where players vote"
+        },
+        {
+          "src": "media/runeforged/33.webp",
+          "w": 1600,
+          "h": 822,
+          "caption": "Voting for a faction"
+        },
+        {
+          "src": "media/runeforged/34.webp",
+          "w": 1600,
+          "h": 816,
+          "caption": "A player ignites a star"
+        },
+        {
+          "src": "media/runeforged/35.webp",
+          "w": 1284,
+          "h": 448,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/36.webp",
+          "w": 1600,
+          "h": 822,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/37.webp",
+          "w": 1308,
+          "h": 572,
+          "caption": "The vote ends and the blessing is given"
+        },
+        {
+          "src": "media/runeforged/38.webp",
+          "w": 1234,
+          "h": 1122,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/39.webp",
+          "w": 1600,
+          "h": 821,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforged/40.webp",
+          "w": 704,
+          "h": 660,
+          "caption": ""
+        }
+      ],
+      "hidden": false,
+      "visibility": "public",
+      "links": []
+    },
+    {
+      "id": "runeforgedvote",
+      "title": "RuneForgedVote",
+      "type": "Plugin",
+      "version": "Minecraft 1.20 to 1.21",
+      "status": "",
+      "summary": "Turns server votes into an event that everyone online takes part in.",
+      "description": "Each vote adds a star to the Oracle at spawn. When the count reaches 50, chat goes quiet and players choose a faction: Ignis, Cryo, Terra or Aether. The winner gives the whole server its blessing, such as Strength or Speed.\n\nThen the stars fall. Players harvest the geodes they leave behind and use the pieces to craft around 40 special items, from a pickaxe that smelts ore to a staff that teleports you eight blocks.",
+      "cover": "media/runeforgedvote/cover.webp",
+      "photos": [
+        {
+          "src": "media/runeforgedvote/01.webp",
+          "w": 1596,
+          "h": 792,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/02.webp",
+          "w": 521,
+          "h": 273,
+          "caption": "The Oracle counts votes toward 50"
+        },
+        {
+          "src": "media/runeforgedvote/03.webp",
+          "w": 703,
+          "h": 762,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/04.webp",
+          "w": 577,
+          "h": 642,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/05.webp",
+          "w": 660,
+          "h": 687,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/06.webp",
+          "w": 756,
+          "h": 109,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/07.webp",
+          "w": 992,
+          "h": 54,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/08.webp",
+          "w": 542,
+          "h": 170,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/09.webp",
+          "w": 601,
+          "h": 181,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/10.webp",
+          "w": 653,
+          "h": 170,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/11.webp",
+          "w": 707,
+          "h": 172,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/12.webp",
+          "w": 842,
+          "h": 643,
+          "caption": "Ignis Pickaxe recipe"
+        },
+        {
+          "src": "media/runeforgedvote/13.webp",
+          "w": 860,
+          "h": 367,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/14.webp",
+          "w": 918,
+          "h": 321,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/15.webp",
+          "w": 805,
+          "h": 302,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/16.webp",
+          "w": 787,
+          "h": 324,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/17.webp",
+          "w": 872,
+          "h": 335,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/18.webp",
+          "w": 828,
+          "h": 338,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/19.webp",
+          "w": 838,
+          "h": 333,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/20.webp",
+          "w": 798,
+          "h": 314,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/21.webp",
+          "w": 940,
+          "h": 317,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/22.webp",
+          "w": 744,
+          "h": 287,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/23.webp",
+          "w": 847,
+          "h": 316,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/24.webp",
+          "w": 868,
+          "h": 281,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/25.webp",
+          "w": 874,
+          "h": 336,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/26.webp",
+          "w": 823,
+          "h": 365,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/27.webp",
+          "w": 847,
+          "h": 311,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/28.webp",
+          "w": 799,
+          "h": 306,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/29.webp",
+          "w": 907,
+          "h": 446,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/30.webp",
+          "w": 946,
+          "h": 314,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/31.webp",
+          "w": 928,
+          "h": 299,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/32.webp",
+          "w": 792,
+          "h": 309,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/33.webp",
+          "w": 810,
+          "h": 316,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/34.webp",
+          "w": 685,
+          "h": 275,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/35.webp",
+          "w": 785,
+          "h": 361,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/36.webp",
+          "w": 859,
+          "h": 318,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/37.webp",
+          "w": 805,
+          "h": 350,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/38.webp",
+          "w": 881,
+          "h": 300,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/39.webp",
+          "w": 986,
+          "h": 301,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/40.webp",
+          "w": 774,
+          "h": 313,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/41.webp",
+          "w": 731,
+          "h": 326,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/42.webp",
+          "w": 719,
+          "h": 341,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/43.webp",
+          "w": 902,
+          "h": 296,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/44.webp",
+          "w": 838,
+          "h": 308,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/45.webp",
+          "w": 740,
+          "h": 328,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/46.webp",
+          "w": 774,
+          "h": 330,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/47.webp",
+          "w": 831,
+          "h": 399,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/48.webp",
+          "w": 849,
+          "h": 332,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/49.webp",
+          "w": 805,
+          "h": 271,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedvote/50.webp",
+          "w": 857,
+          "h": 312,
+          "caption": ""
+        }
+      ],
+      "hidden": false,
+      "visibility": "public",
+      "links": []
+    },
+    {
+      "id": "runeforgedrunes",
+      "title": "RuneForgedRunes",
+      "type": "Plugin",
+      "version": "",
+      "status": "",
+      "summary": "Sixty collectible runes that add abilities to weapons, armour and tools.",
+      "description": "Runes are sorted into six groups: combat, mining, farming, foraging, enchanting and sorcery. Each has a rarity, a success chance and the gear it works on, and players apply them at a Rune Forge.\n\nThe Vampire Rune can heal you when you land a hit. The Dragon Fly Rune lets you double jump. Runes you don't want can be salvaged.",
+      "cover": "media/runeforgedrunes/cover.webp",
+      "photos": [
+        {
+          "src": "media/runeforgedrunes/01.webp",
+          "w": 514,
+          "h": 207,
+          "caption": "The six rune categories"
+        },
+        {
+          "src": "media/runeforgedrunes/02.webp",
+          "w": 513,
+          "h": 206,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/03.webp",
+          "w": 512,
+          "h": 203,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/04.webp",
+          "w": 540,
+          "h": 205,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/05.webp",
+          "w": 641,
+          "h": 203,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/06.webp",
+          "w": 693,
+          "h": 208,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/07.webp",
+          "w": 516,
+          "h": 314,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/08.webp",
+          "w": 590,
+          "h": 415,
+          "caption": "Vampire Rune"
+        },
+        {
+          "src": "media/runeforgedrunes/09.webp",
+          "w": 754,
+          "h": 416,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/10.webp",
+          "w": 664,
+          "h": 435,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/11.webp",
+          "w": 520,
+          "h": 349,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/12.webp",
+          "w": 624,
+          "h": 331,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/13.webp",
+          "w": 428,
+          "h": 374,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/14.webp",
+          "w": 620,
+          "h": 358,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/15.webp",
+          "w": 672,
+          "h": 302,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/16.webp",
+          "w": 627,
+          "h": 349,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/17.webp",
+          "w": 1076,
+          "h": 438,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/18.webp",
+          "w": 606,
+          "h": 439,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/19.webp",
+          "w": 862,
+          "h": 444,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/20.webp",
+          "w": 1214,
+          "h": 435,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/21.webp",
+          "w": 998,
+          "h": 503,
+          "caption": "Dragon Fly Rune"
+        },
+        {
+          "src": "media/runeforgedrunes/22.webp",
+          "w": 517,
+          "h": 315,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/23.webp",
+          "w": 514,
+          "h": 320,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/24.webp",
+          "w": 514,
+          "h": 314,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/25.webp",
+          "w": 512,
+          "h": 314,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/26.webp",
+          "w": 513,
+          "h": 320,
+          "caption": ""
+        },
+        {
+          "src": "media/runeforgedrunes/27.webp",
+          "w": 745,
+          "h": 204,
+          "caption": ""
+        }
+      ],
+      "hidden": false,
+      "visibility": "private",
+      "links": []
+    },
+    {
+      "id": "vortexdesk",
+      "title": "VortexDesk",
+      "type": "Plugin",
+      "version": "Minecraft 1.20+",
+      "status": "",
+      "summary": "Manage your Minecraft server from a page in your browser.",
+      "description": "A web dashboard for server owners, with a live console and BlueMap support, so you can look after the server without joining the game.",
+      "cover": "media/vortexdesk/cover.webp",
+      "photos": [],
+      "hidden": false,
+      "visibility": "public",
+      "links": [
+        {
+          "title": "VortexDesk on BuiltByBit",
+          "url": "https://builtbybit.com/resources/vortexdesk.134974/"
+        }
+      ]
+    },
+    {
+      "id": "vortexlabsbot",
+      "title": "VortexLabs Bot",
+      "type": "Discord bot",
+      "version": "Discord",
+      "status": "",
+      "summary": "Orders, support tickets, moderation and giveaways for a Discord server.",
+      "description": "This bot runs the VortexLabs Discord. Customers pick a service, see a price range and fill in an order form without leaving Discord. Support works the same way, with separate tickets for bugs, billing and reports.\n\nStaff get commands for warnings, timeouts, bans, giveaways and ticket stats. New members get a welcome message with buttons to the right channels.",
+      "cover": "media/vortexlabsbot/cover.webp",
+      "photos": [
+        {
+          "src": "media/vortexlabsbot/01.webp",
+          "w": 766,
+          "h": 344,
+          "caption": "Welcome message"
+        },
+        {
+          "src": "media/vortexlabsbot/02.webp",
+          "w": 593,
+          "h": 214,
+          "caption": ""
+        },
+        {
+          "src": "media/vortexlabsbot/03.webp",
+          "w": 597,
+          "h": 408,
+          "caption": "Choosing a service"
+        },
+        {
+          "src": "media/vortexlabsbot/04.webp",
+          "w": 567,
+          "h": 268,
+          "caption": ""
+        },
+        {
+          "src": "media/vortexlabsbot/05.webp",
+          "w": 542,
+          "h": 718,
+          "caption": "Order form"
+        },
+        {
+          "src": "media/vortexlabsbot/06.webp",
+          "w": 542,
+          "h": 211,
+          "caption": ""
+        },
+        {
+          "src": "media/vortexlabsbot/07.webp",
+          "w": 499,
+          "h": 382,
+          "caption": ""
+        },
+        {
+          "src": "media/vortexlabsbot/08.webp",
+          "w": 539,
+          "h": 613,
+          "caption": "Support form"
+        },
+        {
+          "src": "media/vortexlabsbot/09.webp",
+          "w": 1105,
+          "h": 417,
+          "caption": ""
+        },
+        {
+          "src": "media/vortexlabsbot/10.webp",
+          "w": 1099,
+          "h": 440,
+          "caption": ""
+        },
+        {
+          "src": "media/vortexlabsbot/11.webp",
+          "w": 1109,
+          "h": 443,
+          "caption": ""
+        },
+        {
+          "src": "media/vortexlabsbot/12.webp",
+          "w": 1107,
+          "h": 320,
+          "caption": ""
+        }
+      ],
+      "hidden": false,
+      "visibility": "public",
+      "links": []
+    },
+    {
+      "id": "grimstonediscordserver",
+      "title": "Grimstone Network",
+      "type": "Discord server",
+      "version": "Discord",
+      "status": "",
+      "summary": "A Halloween-themed Discord for a Minecraft network.",
+      "description": "Channels, roles and permissions set up from an empty server, with every section named to fit the theme. It includes welcome messages, a rules channel, tickets, a private staff area and security bots.",
+      "cover": "media/grimstonediscordserver/cover.webp",
+      "photos": [
+        {
+          "src": "media/grimstonediscordserver/01.webp",
+          "w": 592,
+          "h": 544,
+          "caption": ""
+        },
+        {
+          "src": "media/grimstonediscordserver/02.webp",
+          "w": 345,
+          "h": 835,
+          "caption": ""
+        },
+        {
+          "src": "media/grimstonediscordserver/03.webp",
+          "w": 351,
+          "h": 637,
+          "caption": ""
+        },
+        {
+          "src": "media/grimstonediscordserver/04.webp",
+          "w": 348,
+          "h": 234,
+          "caption": ""
+        },
+        {
+          "src": "media/grimstonediscordserver/05.webp",
+          "w": 711,
+          "h": 483,
+          "caption": ""
+        },
+        {
+          "src": "media/grimstonediscordserver/06.webp",
+          "w": 304,
+          "h": 448,
+          "caption": ""
+        }
+      ],
+      "hidden": false,
+      "visibility": "public",
+      "links": []
+    },
+    {
+      "id": "hermessurvival",
+      "title": "Hermes Survival",
+      "type": "Discord server",
+      "version": "Discord",
+      "status": "",
+      "summary": "A Discord for a survival server, with ranks and team voice rooms.",
+      "description": "Set up around how players actually group up: voice rooms for duos, trios and squads, a private area, and in-game ranks as Discord roles. Giveaways, welcome messages and rules are ready to use.",
+      "cover": "media/hermessurvival/cover.webp",
+      "photos": [
+        {
+          "src": "media/hermessurvival/01.webp",
+          "w": 344,
+          "h": 788,
+          "caption": ""
+        },
+        {
+          "src": "media/hermessurvival/02.webp",
+          "w": 338,
+          "h": 568,
+          "caption": ""
+        },
+        {
+          "src": "media/hermessurvival/03.webp",
+          "w": 962,
+          "h": 665,
+          "caption": ""
+        },
+        {
+          "src": "media/hermessurvival/04.webp",
+          "w": 739,
+          "h": 322,
+          "caption": ""
+        },
+        {
+          "src": "media/hermessurvival/05.webp",
+          "w": 1085,
+          "h": 841,
+          "caption": ""
+        },
+        {
+          "src": "media/hermessurvival/06.webp",
+          "w": 279,
+          "h": 289,
+          "caption": ""
+        },
+        {
+          "src": "media/hermessurvival/07.webp",
+          "w": 298,
+          "h": 830,
+          "caption": ""
+        }
+      ],
+      "hidden": false,
+      "visibility": "public",
+      "links": []
+    }
+  ],
+  "services": [
+    {
+      "name": "Custom plugins",
+      "description": "A feature your server needs that no existing plugin does well: abilities, currencies, events, menus. Made for Paper 1.20 and newer.",
+      "price": "",
+      "hidden": false
+    },
+    {
+      "name": "Server setups",
+      "description": "Survival, RPG or minigames, ready to open. Ranks, permissions, economy, shops and menus are configured and tested together.",
+      "price": "",
+      "hidden": false
+    },
+    {
+      "name": "Plugin configuration",
+      "description": "DeluxeMenus, ShopGUI+, CMI and similar plugins set up properly, with menus that match your server.",
+      "price": "",
+      "hidden": false
+    },
+    {
+      "name": "Fixes and lag",
+      "description": "I find what is causing lag, errors or plugin conflicts, fix it, and tell you what it was.",
+      "price": "",
+      "hidden": false
+    },
+    {
+      "name": "Discord bots",
+      "description": "Tickets, order forms, store roles, giveaways and live player counts from your Minecraft server.",
+      "price": "",
+      "hidden": false
+    },
+    {
+      "name": "Discord servers",
+      "description": "Channels, roles, permissions, verification and moderation, set up to match your brand.",
+      "price": "",
+      "hidden": false
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r6",
+      "name": "SerbanKitty",
+      "service": "Custom RPG survival setup",
+      "rating": 5,
+      "quote": "Loved the way how he thinks, his creativity is so op. The server made by Gaurav still running so smooth and well.",
+      "photo": {
+        "src": "media/reviews/06.webp",
+        "w": 1071,
+        "h": 219
+      },
+      "hidden": false
+    },
+    {
+      "id": "r1",
+      "name": "SugoiKenny",
+      "service": "Models and textures",
+      "rating": 5,
+      "quote": "Requested lots of textures and was amazed at the work and efficiency of the team!",
+      "photo": {
+        "src": "media/reviews/01.webp",
+        "w": 865,
+        "h": 186
+      },
+      "hidden": false
+    },
+    {
+      "id": "r2",
+      "name": "BLAZE_XD",
+      "service": "Custom gems plugin",
+      "rating": 5,
+      "quote": "The developer is so nice and hard working and i got perfect results as i thaught about the plugin.",
+      "photo": {
+        "src": "media/reviews/02.webp",
+        "w": 876,
+        "h": 192
+      },
+      "hidden": false
+    },
+    {
+      "id": "r3",
+      "name": "Rana",
+      "service": "Combat FFA plugin",
+      "rating": 4.2,
+      "quote": "I loved the Combat ffa plugin for my server and the configurations are lot much easier to understand. Paying you was worth it.",
+      "photo": {
+        "src": "media/reviews/03.webp",
+        "w": 1042,
+        "h": 439
+      },
+      "hidden": false
+    },
+    {
+      "id": "r4",
+      "name": "SugoiKenny",
+      "service": "Minecraft server",
+      "rating": 5,
+      "quote": "Very communicative and hard working. I would recommend and I will be continuing my work with Gaurav.",
+      "photo": {
+        "src": "media/reviews/04.webp",
+        "w": 1101,
+        "h": 198
+      },
+      "hidden": false
+    },
+    {
+      "id": "r5",
+      "name": "maybe_itsme282",
+      "service": "Bedwars server setup",
+      "rating": 4,
+      "quote": "The Developer is nice and understanding. Loved his work, very kind and detailed person tbh.",
+      "photo": {
+        "src": "media/reviews/05.webp",
+        "w": 1083,
+        "h": 193
+      },
+      "hidden": false
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I pay?",
+      "answer": "Half before I start and half when the work is done and you have tested it.",
+      "hidden": true
+    },
+    {
+      "question": "What if something breaks after delivery?",
+      "answer": "Bugs in my work are fixed free for 14 days after delivery.",
+      "hidden": true
+    },
+    {
+      "question": "Do you use AI?",
+      "answer": "Yes, I use AI tools to help write code. I test everything on a real server before you get it.",
+      "hidden": true
+    },
+    {
+      "question": "Do I own the work?",
+      "answer": "Yes. Once it is paid for, custom work made for you is yours to use on your server.",
+      "hidden": true
+    }
+  ]
+}

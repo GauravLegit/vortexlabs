@@ -1,279 +1,120 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VortexLabs | RuneForged Vote</title>
-  <meta name="description" content="Astral voting events, 3D voting hologram stages, tiered rewards, party milestones, and server multipliers.">
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            dark: { 950: '#080b09', 900: '#0e1411', 800: '#131b17' },
-            emerald: { 400: '#4ade80', 500: '#22c55e', 600: '#16a34a' }
-          },
-          fontFamily: {
-            sans: ['Plus Jakarta Sans', 'sans-serif'],
-            display: ['Outfit', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace']
-          }
-        }
-      }
-    }
-  </script>
-
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
-  <style>
-    .showcase-item {
-      break-inside: avoid;
-      margin-bottom: 0.85rem;
-      transform: translateZ(0);
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RuneForgedVote | VortexLabs</title>
+<meta name="description" content="Turns server votes into an event that everyone online takes part in.">
+<link rel="canonical" href="https://vortexlabs.bond/runeforgedvote">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RuneForgedVote | VortexLabs">
+<meta property="og:description" content="Turns server votes into an event that everyone online takes part in.">
+<meta property="og:url" content="https://vortexlabs.bond/runeforgedvote">
+<meta property="og:image" content="https://vortexlabs.bond/media/runeforgedvote/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#161b19">
+<link rel="icon" href="/assets/logo.webp" type="image/webp">
+<link rel="preload" href="/assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body class="bg-[#080b09] text-zinc-100 min-h-screen selection:bg-emerald-500 selection:text-zinc-950 font-sans antialiased">
-
-  <!-- ================= MINIMAL NAVBAR ================= -->
-  <header class="sticky top-0 z-40 w-full bg-[#080b09]/90 backdrop-blur-md border-b border-zinc-800/60">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      
-      <!-- Left: Back link & Brand -->
-      <div class="flex items-center gap-3">
-        <a href="/#resources" class="text-zinc-400 hover:text-white transition-colors flex items-center gap-1.5 text-xs sm:text-sm font-medium">
-          <i data-lucide="arrow-left" class="w-4 h-4"></i>
-          <span>Resources</span>
-        </a>
-        <span class="text-zinc-700">/</span>
-        <a href="/#home" class="font-display font-extrabold text-white text-base tracking-tight hover:text-emerald-400 transition-colors">
-          Vortex<span class="text-emerald-400">Labs</span>
-        </a>
-      </div>
-
-      <!-- Right: Direct Link to All Showcases -->
-      <div class="flex items-center gap-3">
-        <a href="./gallery.html" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-300 hover:text-white border border-zinc-800 transition-colors flex items-center gap-1.5">
-          <span>All Showcases</span>
-          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-zinc-500"></i>
-        </a>
-      </div>
-
-    </div>
-  </header>
-
-  <!-- ================= MINIMAL SHOWCASE HEADER ================= -->
-  <main class="py-10 sm:py-12">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <!-- Header Info -->
-      <div class="mb-8 max-w-3xl">
-        <div class="flex items-center gap-2 mb-2">
-          <span class="text-[11px] font-mono uppercase tracking-wider text-emerald-400 font-semibold">Astral Alignment & Holograms</span>
-          <span class="text-zinc-700">•</span>
-          <span class="text-xs text-zinc-500 font-mono">50 Captures</span>
-        </div>
-        <h1 class="font-display font-extrabold text-2xl sm:text-4xl text-white tracking-tight mb-2">
-          RuneForged Vote
-        </h1>
-        <p class="text-sm text-zinc-400 leading-relaxed mb-4">
-          Astral voting events, 3D voting hologram stages, tiered rewards, party milestones, and server multipliers.
-        </p>
-
-        <!-- Meta tags -->
-        <div class="flex flex-wrap items-center gap-2 pt-1">
-          <span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">Astral Alignments</span><span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">3D Hologram Stage</span><span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">Tiered Rewards</span><span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">Streak Multipliers</span><span class="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">50 Captures</span>
-        </div>
-      </div>
-
-      <!-- Masonry Grid -->
-      <div id="grid-container" class="columns-1 sm:columns-2 md:columns-3 xl:columns-4 gap-3 sm:gap-4 space-y-3 sm:space-y-4">
-        <!-- Injected via JavaScript -->
-      </div>
-
-    </div>
-  </main>
-
-  <!-- ================= MINIMAL LIGHTBOX ================= -->
-  <div id="lightbox" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-200 flex flex-col justify-between">
-    
-    <!-- Top Bar inside Lightbox -->
-    <div class="px-4 sm:px-6 py-3.5 flex items-center justify-between border-b border-zinc-800/80 bg-zinc-950/80">
-      <div class="flex items-center gap-2.5">
-        <span class="text-xs font-mono uppercase text-emerald-400 font-semibold">RuneForged Vote</span>
-        <span class="text-zinc-700">•</span>
-        <span id="lb-counter" class="text-xs text-zinc-400 font-mono"></span>
-      </div>
-      
-      <div class="flex items-center gap-2">
-        <a id="lb-raw" href="#" target="_blank" class="p-1.5 rounded-lg text-zinc-400 hover:text-white hover:bg-zinc-900 transition-colors" title="Open full image in new tab">
-          <i data-lucide="external-link" class="w-4 h-4"></i>
-        </a>
-        <button id="close-lb" class="p-1.5 rounded-lg text-zinc-400 hover:text-white hover:bg-zinc-900 transition-colors" aria-label="Close">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
-      </div>
-    </div>
-
-    <!-- Center Stage -->
-    <div class="relative flex-1 flex items-center justify-center p-3 sm:p-6 overflow-hidden select-none" id="lb-stage">
-      
-      <!-- Prev Button -->
-      <button id="lb-prev" class="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 z-20 p-2.5 rounded-full bg-zinc-900/80 hover:bg-emerald-500 hover:text-zinc-950 text-white border border-zinc-800 transition-all" aria-label="Previous">
-        <i data-lucide="chevron-left" class="w-5 h-5"></i>
-      </button>
-
-      <!-- Current Image -->
-      <img id="lb-image" src="" alt="Showcase Preview" class="max-h-[82vh] max-w-[92vw] object-contain rounded-lg border border-zinc-800 shadow-2xl transition-transform duration-150">
-
-      <!-- Next Button -->
-      <button id="lb-next" class="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 z-20 p-2.5 rounded-full bg-zinc-900/80 hover:bg-emerald-500 hover:text-zinc-950 text-white border border-zinc-800 transition-all" aria-label="Next">
-        <i data-lucide="chevron-right" class="w-5 h-5"></i>
-      </button>
-
-    </div>
-
-    <!-- Bottom Bar -->
-    <div class="px-4 py-2.5 text-center text-xs text-zinc-500 border-t border-zinc-800/80 bg-zinc-950/80">
-      <span>Use <kbd class="px-1.5 py-0.5 rounded bg-zinc-900 text-zinc-300 font-mono text-[11px]">←</kbd> <kbd class="px-1.5 py-0.5 rounded bg-zinc-900 text-zinc-300 font-mono text-[11px]">→</kbd> or swipe to navigate • <kbd class="px-1.5 py-0.5 rounded bg-zinc-900 text-zinc-300 font-mono text-[11px]">ESC</kbd> to close</span>
-    </div>
-
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="/"><img src="/assets/logo.webp" width="36" height="36" alt="">VortexLabs</a>
+    <nav aria-label="Main">
+      <a href="/#work">Work</a>
+      <a href="/#services">Services</a>
+      <a href="/#reviews">Reviews</a>
+      <a href="/#contact">Contact</a>
+    </nav>
   </div>
+</header>
+<main id="main">
 
-  <!-- ================= MINIMAL FOOTER ================= -->
-  <footer class="border-t border-zinc-800/60 py-8 text-center text-xs text-zinc-500">
-    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="flex items-center gap-2">
-        <span class="font-display font-bold text-white text-sm">Vortex<span class="text-emerald-400">Labs</span></span>
-        <span class="text-zinc-700">•</span>
-        <span>RuneForged Vote</span>
-      </div>
-      <div class="flex items-center gap-4 text-xs">
-        <a href="/#resources" class="hover:text-zinc-300 transition-colors">Resources</a>
-        <span>•</span>
-        <a href="./gallery.html" class="hover:text-zinc-300 transition-colors">All Showcases</a>
-        <span>•</span>
-        <a href="/#contact" class="hover:text-zinc-300 transition-colors">Contact</a>
-      </div>
+<article class="wrap project">
+  <p class="back"><a href="/#work">All work</a></p>
+  <div class="split project-head">
+    <div>
+      <h1>RuneForgedVote</h1>
+      <p class="meta">Plugin, Minecraft 1.20 to 1.21</p>
     </div>
-  </footer>
-
-  <script>
-    let IMAGES = ["./images/runeforgedvote/Screenshot%202026-09-13%20171805.png", "./images/runeforgedvote/Screenshot%202026-09-13%20175840.png", "./images/runeforgedvote/Screenshot%202026-09-13%20175852.png", "./images/runeforgedvote/Screenshot%202026-09-13%20175906.png", "./images/runeforgedvote/Screenshot%202026-09-13%20175928.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180134.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180212.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180300.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180319.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180336.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180347.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180431.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180448.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180458.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180554.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180603.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180612.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180621.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180635.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180643.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180652.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180701.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180857.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180905.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180929.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180938.png", "./images/runeforgedvote/Screenshot%202026-09-13%20180945.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181452.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181728.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181737.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181745.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181805.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181814.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181823.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181831.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181843.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181919.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181946.png", "./images/runeforgedvote/Screenshot%202026-09-13%20181953.png", "./images/runeforgedvote/Screenshot%202026-09-13%20182000.png", "./images/runeforgedvote/Screenshot%202026-09-13%20182010.png", "./images/runeforgedvote/Screenshot%202026-09-13%20182019.png", "./images/runeforgedvote/Screenshot%202026-09-13%20182026.png", "./images/runeforgedvote/Screenshot%202026-09-13%20182034.png", "./images/runeforgedvote/Screenshot%202026-09-13%20182042.png", "./images/runeforgedvote/Screenshot%202026-09-13%20182050.png", "./images/runeforgedvote/Screenshot%202026-09-13%20182103.png", "./images/runeforgedvote/Screenshot%202026-09-13%20182111.png", "./images/runeforgedvote/Screenshot%202026-09-13%20182120.png", "./images/runeforgedvote/Screenshot%202026-09-13%20182514.png"];
-    let currentIndex = 0;
-
-    const container = document.getElementById('grid-container');
-    const lightbox = document.getElementById('lightbox');
-    const lbImage = document.getElementById('lb-image');
-    const lbCounter = document.getElementById('lb-counter');
-    const lbRaw = document.getElementById('lb-raw');
-    const closeLb = document.getElementById('close-lb');
-    const lbPrev = document.getElementById('lb-prev');
-    const lbNext = document.getElementById('lb-next');
-    const lbStage = document.getElementById('lb-stage');
-
-    function render() {
-      container.innerHTML = '';
-      IMAGES.forEach((src, idx) => {
-        const item = document.createElement('div');
-        item.className = 'showcase-item rounded-xl overflow-hidden bg-zinc-950 border border-zinc-800/60 hover:border-emerald-500/50 transition-all duration-300 group cursor-pointer relative';
-        item.innerHTML = `
-          <img src="${src}" alt="Capture #${idx + 1}" loading="lazy" class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-[1.02]">
-          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-end justify-between p-3">
-            <span class="text-xs font-medium text-white truncate drop-shadow">Capture #${idx + 1}</span>
-            <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-emerald-400"></i>
-          </div>
-        `;
-        item.addEventListener('click', () => openLb(idx));
-        container.appendChild(item);
-      });
-
-      if (window.lucide) lucide.createIcons();
-    }
-
-    function openLb(index) {
-      currentIndex = index;
-      updateLb();
-      lightbox.classList.remove('opacity-0', 'pointer-events-none');
-      lightbox.classList.add('opacity-100', 'pointer-events-auto');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function updateLb() {
-      lbImage.src = IMAGES[currentIndex];
-      lbCounter.textContent = `${currentIndex + 1} / ${IMAGES.length}`;
-      lbRaw.href = IMAGES[currentIndex];
-    }
-
-    function closeLbModal() {
-      lightbox.classList.add('opacity-0', 'pointer-events-none');
-      lightbox.classList.remove('opacity-100', 'pointer-events-auto');
-      document.body.style.overflow = 'auto';
-      setTimeout(() => { lbImage.src = ''; }, 200);
-    }
-
-    function prev() {
-      currentIndex = (currentIndex > 0) ? currentIndex - 1 : IMAGES.length - 1;
-      updateLb();
-    }
-
-    function next() {
-      currentIndex = (currentIndex < IMAGES.length - 1) ? currentIndex + 1 : 0;
-      updateLb();
-    }
-
-    closeLb.addEventListener('click', closeLbModal);
-    lbPrev.addEventListener('click', (e) => { e.stopPropagation(); prev(); });
-    lbNext.addEventListener('click', (e) => { e.stopPropagation(); next(); });
-    lightbox.addEventListener('click', (e) => {
-      if (e.target === lightbox || e.target === lbStage) closeLbModal();
-    });
-
-    document.addEventListener('keydown', (e) => {
-      if (!lightbox.classList.contains('opacity-100')) return;
-      if (e.key === 'Escape') closeLbModal();
-      if (e.key === 'ArrowLeft') prev();
-      if (e.key === 'ArrowRight') next();
-    });
-
-    // Swipe gestures
-    let startX = 0;
-    lbStage.addEventListener('touchstart', (e) => { startX = e.changedTouches[0].screenX; }, { passive: true });
-    lbStage.addEventListener('touchend', (e) => {
-      const diff = e.changedTouches[0].screenX - startX;
-      if (Math.abs(diff) > 40) {
-        if (diff > 0) prev();
-        else next();
-      }
-    }, { passive: true });
-
-    render();
-
-    // Live Dynamic Sync with gallery-data.json
-    async function syncShowcaseData() {
-      try {
-        const res = await fetch('./gallery-data.json?v=' + Date.now());
-        if (res.ok) {
-          const all = await res.json();
-          const filtered = all.filter(it => it.category === 'runeforgedvote');
-          if (filtered.length > 0) {
-            IMAGES = filtered.map(x => x.src);
-            render();
-          }
-        }
-      } catch (e) {}
-    }
-    syncShowcaseData();
-
-  </script>
+    <div class="prose">
+      <p>Each vote adds a star to the Oracle at spawn. When the count reaches 50, chat goes quiet and players choose a faction: Ignis, Cryo, Terra or Aether. The winner gives the whole server its blessing, such as Strength or Speed.</p>
+<p>Then the stars fall. Players harvest the geodes they leave behind and use the pieces to craft around 40 special items, from a pickaxe that smelts ore to a staff that teleports you eight blocks.</p>
+      
+    </div>
+  </div>
+  <div class="project-cover"><img src="/media/runeforgedvote/cover.webp" alt="RuneForgedVote"></div>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <figure><a href="/media/runeforgedvote/01.webp" data-view data-cap=""><img src="/media/runeforgedvote/01.webp" width="1596" height="792" alt="RuneForgedVote, screenshot 1" loading="lazy"></a></figure>
+    <figure><a href="/media/runeforgedvote/02.webp" data-view data-cap="The Oracle counts votes toward 50"><img src="/media/runeforgedvote/02.webp" width="521" height="273" alt="The Oracle counts votes toward 50" loading="lazy"></a><figcaption>The Oracle counts votes toward 50</figcaption></figure>
+    <figure><a href="/media/runeforgedvote/03.webp" data-view data-cap=""><img src="/media/runeforgedvote/03.webp" width="703" height="762" alt="RuneForgedVote, screenshot 3" loading="lazy"></a></figure>
+    <figure><a href="/media/runeforgedvote/04.webp" data-view data-cap=""><img src="/media/runeforgedvote/04.webp" width="577" height="642" alt="RuneForgedVote, screenshot 4" loading="lazy"></a></figure>
+    <figure><a href="/media/runeforgedvote/05.webp" data-view data-cap=""><img src="/media/runeforgedvote/05.webp" width="660" height="687" alt="RuneForgedVote, screenshot 5" loading="lazy"></a></figure>
+    <figure><a href="/media/runeforgedvote/06.webp" data-view data-cap=""><img src="/media/runeforgedvote/06.webp" width="756" height="109" alt="RuneForgedVote, screenshot 6" loading="lazy"></a></figure>
+    <figure><a href="/media/runeforgedvote/07.webp" data-view data-cap=""><img src="/media/runeforgedvote/07.webp" width="992" height="54" alt="RuneForgedVote, screenshot 7" loading="lazy"></a></figure>
+    <figure><a href="/media/runeforgedvote/08.webp" data-view data-cap=""><img src="/media/runeforgedvote/08.webp" width="542" height="170" alt="RuneForgedVote, screenshot 8" loading="lazy"></a></figure>
+    <figure><a href="/media/runeforgedvote/09.webp" data-view data-cap=""><img src="/media/runeforgedvote/09.webp" width="601" height="181" alt="RuneForgedVote, screenshot 9" loading="lazy"></a></figure>
+    <figure><a href="/media/runeforgedvote/10.webp" data-view data-cap=""><img src="/media/runeforgedvote/10.webp" width="653" height="170" alt="RuneForgedVote, screenshot 10" loading="lazy"></a></figure>
+    <figure><a href="/media/runeforgedvote/11.webp" data-view data-cap=""><img src="/media/runeforgedvote/11.webp" width="707" height="172" alt="RuneForgedVote, screenshot 11" loading="lazy"></a></figure>
+    <figure><a href="/media/runeforgedvote/12.webp" data-view data-cap="Ignis Pickaxe recipe"><img src="/media/runeforgedvote/12.webp" width="842" height="643" alt="Ignis Pickaxe recipe" loading="lazy"></a><figcaption>Ignis Pickaxe recipe</figcaption></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/13.webp" data-view data-cap=""><img src="/media/runeforgedvote/13.webp" width="860" height="367" alt="RuneForgedVote, screenshot 13" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/14.webp" data-view data-cap=""><img src="/media/runeforgedvote/14.webp" width="918" height="321" alt="RuneForgedVote, screenshot 14" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/15.webp" data-view data-cap=""><img src="/media/runeforgedvote/15.webp" width="805" height="302" alt="RuneForgedVote, screenshot 15" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/16.webp" data-view data-cap=""><img src="/media/runeforgedvote/16.webp" width="787" height="324" alt="RuneForgedVote, screenshot 16" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/17.webp" data-view data-cap=""><img src="/media/runeforgedvote/17.webp" width="872" height="335" alt="RuneForgedVote, screenshot 17" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/18.webp" data-view data-cap=""><img src="/media/runeforgedvote/18.webp" width="828" height="338" alt="RuneForgedVote, screenshot 18" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/19.webp" data-view data-cap=""><img src="/media/runeforgedvote/19.webp" width="838" height="333" alt="RuneForgedVote, screenshot 19" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/20.webp" data-view data-cap=""><img src="/media/runeforgedvote/20.webp" width="798" height="314" alt="RuneForgedVote, screenshot 20" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/21.webp" data-view data-cap=""><img src="/media/runeforgedvote/21.webp" width="940" height="317" alt="RuneForgedVote, screenshot 21" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/22.webp" data-view data-cap=""><img src="/media/runeforgedvote/22.webp" width="744" height="287" alt="RuneForgedVote, screenshot 22" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/23.webp" data-view data-cap=""><img src="/media/runeforgedvote/23.webp" width="847" height="316" alt="RuneForgedVote, screenshot 23" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/24.webp" data-view data-cap=""><img src="/media/runeforgedvote/24.webp" width="868" height="281" alt="RuneForgedVote, screenshot 24" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/25.webp" data-view data-cap=""><img src="/media/runeforgedvote/25.webp" width="874" height="336" alt="RuneForgedVote, screenshot 25" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/26.webp" data-view data-cap=""><img src="/media/runeforgedvote/26.webp" width="823" height="365" alt="RuneForgedVote, screenshot 26" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/27.webp" data-view data-cap=""><img src="/media/runeforgedvote/27.webp" width="847" height="311" alt="RuneForgedVote, screenshot 27" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/28.webp" data-view data-cap=""><img src="/media/runeforgedvote/28.webp" width="799" height="306" alt="RuneForgedVote, screenshot 28" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/29.webp" data-view data-cap=""><img src="/media/runeforgedvote/29.webp" width="907" height="446" alt="RuneForgedVote, screenshot 29" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/30.webp" data-view data-cap=""><img src="/media/runeforgedvote/30.webp" width="946" height="314" alt="RuneForgedVote, screenshot 30" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/31.webp" data-view data-cap=""><img src="/media/runeforgedvote/31.webp" width="928" height="299" alt="RuneForgedVote, screenshot 31" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/32.webp" data-view data-cap=""><img src="/media/runeforgedvote/32.webp" width="792" height="309" alt="RuneForgedVote, screenshot 32" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/33.webp" data-view data-cap=""><img src="/media/runeforgedvote/33.webp" width="810" height="316" alt="RuneForgedVote, screenshot 33" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/34.webp" data-view data-cap=""><img src="/media/runeforgedvote/34.webp" width="685" height="275" alt="RuneForgedVote, screenshot 34" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/35.webp" data-view data-cap=""><img src="/media/runeforgedvote/35.webp" width="785" height="361" alt="RuneForgedVote, screenshot 35" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/36.webp" data-view data-cap=""><img src="/media/runeforgedvote/36.webp" width="859" height="318" alt="RuneForgedVote, screenshot 36" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/37.webp" data-view data-cap=""><img src="/media/runeforgedvote/37.webp" width="805" height="350" alt="RuneForgedVote, screenshot 37" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/38.webp" data-view data-cap=""><img src="/media/runeforgedvote/38.webp" width="881" height="300" alt="RuneForgedVote, screenshot 38" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/39.webp" data-view data-cap=""><img src="/media/runeforgedvote/39.webp" width="986" height="301" alt="RuneForgedVote, screenshot 39" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/40.webp" data-view data-cap=""><img src="/media/runeforgedvote/40.webp" width="774" height="313" alt="RuneForgedVote, screenshot 40" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/41.webp" data-view data-cap=""><img src="/media/runeforgedvote/41.webp" width="731" height="326" alt="RuneForgedVote, screenshot 41" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/42.webp" data-view data-cap=""><img src="/media/runeforgedvote/42.webp" width="719" height="341" alt="RuneForgedVote, screenshot 42" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/43.webp" data-view data-cap=""><img src="/media/runeforgedvote/43.webp" width="902" height="296" alt="RuneForgedVote, screenshot 43" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/44.webp" data-view data-cap=""><img src="/media/runeforgedvote/44.webp" width="838" height="308" alt="RuneForgedVote, screenshot 44" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/45.webp" data-view data-cap=""><img src="/media/runeforgedvote/45.webp" width="740" height="328" alt="RuneForgedVote, screenshot 45" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/46.webp" data-view data-cap=""><img src="/media/runeforgedvote/46.webp" width="774" height="330" alt="RuneForgedVote, screenshot 46" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/47.webp" data-view data-cap=""><img src="/media/runeforgedvote/47.webp" width="831" height="399" alt="RuneForgedVote, screenshot 47" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/48.webp" data-view data-cap=""><img src="/media/runeforgedvote/48.webp" width="849" height="332" alt="RuneForgedVote, screenshot 48" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/49.webp" data-view data-cap=""><img src="/media/runeforgedvote/49.webp" width="805" height="271" alt="RuneForgedVote, screenshot 49" loading="lazy"></a></figure>
+    <figure class="more" hidden><a href="/media/runeforgedvote/50.webp" data-view data-cap=""><img src="/media/runeforgedvote/50.webp" width="857" height="312" alt="RuneForgedVote, screenshot 50" loading="lazy"></a></figure>
+  </div>
+  <p class="actions"><button type="button" class="btn btn-plain" data-more>Show all 50 screenshots</button></p>
+  <p class="next">Next project: <a href="/runeforgedrunes">RuneForgedRunes</a></p>
+</article>
+</main>
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p>VortexLabs, run by Gaurav. Not affiliated with Mojang or Microsoft.</p>
+    <p><a href="https://discord.gg/ckJHr36Bet" rel="noopener">Discord</a></p>
+  </div>
+</footer>
+<dialog class="viewer" id="viewer" aria-label="Photo viewer">
+  <button class="viewer-close" type="button" data-close>Close</button>
+  <figure><img id="viewer-img" alt=""><figcaption id="viewer-cap"></figcaption></figure>
+  <div class="viewer-nav"><button type="button" data-prev>Previous</button><span id="viewer-n"></span><button type="button" data-next>Next</button></div>
+</dialog>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
