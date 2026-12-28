@@ -1156,22 +1156,23 @@
     {
       "question": "How do I pay?",
       "answer": "Half before I start and half when the work is done and you have tested it.",
-      "hidden": true
+      "hidden": false
     },
     {
       "question": "What if something breaks after delivery?",
       "answer": "Bugs in my work are fixed free for 14 days after delivery.",
-      "hidden": true
+      "hidden": false
     },
     {
       "question": "Do you use AI?",
       "answer": "Yes, I use AI tools to help write code. I test everything on a real server before you get it.",
-      "hidden": true
+      "hidden": false
     },
     {
       "question": "Do I own the work?",
       "answer": "Yes. Once it is paid for, custom work made for you is yours to use on your server.",
-      "hidden": true
+      "hidden": false
     }
-  ]
+  ],
+  "updated": "2026-12-28T11:57:44.303Z"
 }
