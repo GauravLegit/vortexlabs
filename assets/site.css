@@ -85,6 +85,13 @@ a:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
 .slot:focus-visible { z-index: 2; outline: 4px solid var(--green); }
 
 /* work */
+.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.filters button { font: inherit; font-size: 1rem; min-height: 44px; padding: 8px 14px; border: 1px solid #66736c; border-radius: 4px; background: transparent; color: var(--ink); cursor: pointer; }
+.filters button:hover { border-color: var(--ink); background: var(--raised); }
+.filters button[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #07130c; font-weight: 600; }
+.filters span { margin-left: 4px; opacity: .75; }
+.job[hidden], #work .actions[hidden] { display: none; }
+#work > .actions { margin-top: clamp(32px, 4vw, 48px); }
 .jobs { display: grid; gap: clamp(36px, 5vw, 60px) clamp(24px, 3vw, 40px); margin-top: 28px; }
 .job { display: grid; gap: 16px; align-content: start; }
 .job-pic { display: block; background: var(--night); aspect-ratio: 2 / 1; overflow: hidden; }

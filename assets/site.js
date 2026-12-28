@@ -25,6 +25,26 @@
     b.parentElement.remove();
   }));
 
+  // Project buttons: one kind of work at a time. /?show=skins#work opens on that kind.
+  const kinds = [...document.querySelectorAll('[data-group]')], jobs = [...document.querySelectorAll('.job')], all = document.querySelector('[data-all]');
+  if (kinds.length) {
+    let open = false;
+    const show = (name) => {
+      kinds.forEach((k) => k.setAttribute('aria-pressed', k.dataset.group === name));
+      jobs.forEach((j) => { j.hidden = name ? j.dataset.kind !== name : !open && 'late' in j.dataset; });
+      all.parentElement.hidden = !!name || open;
+    };
+    const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    kinds.forEach((k) => k.addEventListener('click', () => {
+      show(k.dataset.group);
+      history.replaceState(null, '', k.dataset.group ? `?show=${slug(k.dataset.group)}#work` : location.pathname);
+    }));
+    all.addEventListener('click', () => { open = true; show(''); });
+    const want = new URLSearchParams(location.search).get('show');
+    const start = want && kinds.find((k) => k.dataset.group && slug(k.dataset.group) === want);
+    if (start) show(start.dataset.group);
+  }
+
   // Copy the Discord username
   document.querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; }

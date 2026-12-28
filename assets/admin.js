@@ -261,7 +261,7 @@
         h('button', { type: 'button', class: 'danger', onclick: () => ask('Delete this project?', `"${p.title}" and its pictures will leave the website when you publish. You can press Undo before that.`, 'Delete project', () => { view = { tab: 'projects' }; change(() => { content.projects = content.projects.filter((x) => x.id !== p.id); }, 'Project deleted. Press Undo to bring it back.'); }, true) }, 'Delete'))),
       h('section', { class: 'panel' }, h('h2', {}, 'Details'),
         field('Name', p, 'title'),
-        h('div', { class: 'two' }, field('Type', p, 'type', { placeholder: 'Plugin, Server setup, Discord bot' }), field('Version', p, 'version', { placeholder: 'Minecraft 1.21' })),
+        h('div', { class: 'two' }, field('Type', p, 'type', { placeholder: 'Plugin, Server setup, Discord bot, Minecraft skin, Texture pack, 3D model' }), field('Version', p, 'version', { placeholder: 'Minecraft 1.21' })),
         field('One-line summary', p, 'summary', { area: true, rows: 2, help: 'Shown on the home page.' }),
         field('Full description', p, 'description', { area: true, rows: 7, help: "Shown on the project's own page. Leave an empty line to start a new paragraph." }),
         field('Note', p, 'status', { help: 'Optional. For example: Coming soon.' }),

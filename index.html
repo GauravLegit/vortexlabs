@@ -61,8 +61,17 @@
 </section>
 <section id="work" class="wrap band">
   <h2>Work</h2>
+  <div class="filters" role="group" aria-label="Kind of work">
+    <button type="button" data-group="" aria-pressed="true">All <span>47</span></button>
+    <button type="button" data-group="Servers" aria-pressed="false">Servers <span>3</span></button>
+    <button type="button" data-group="Plugins" aria-pressed="false">Plugins <span>8</span></button>
+    <button type="button" data-group="Discord bots" aria-pressed="false">Discord bots <span>6</span></button>
+    <button type="button" data-group="Skins" aria-pressed="false">Skins <span>10</span></button>
+    <button type="button" data-group="Texture packs" aria-pressed="false">Texture packs <span>10</span></button>
+    <button type="button" data-group="3D models" aria-pressed="false">3D models <span>10</span></button>
+  </div>
   <div class="jobs">
-      <article class="job job-lead">
+      <article class="job job-lead" data-kind="Servers">
         <a class="job-pic" href="/runeforged" tabindex="-1" aria-hidden="true"><img src="/media/runeforged/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/runeforged">RuneForged Survival</a></h3>
@@ -70,7 +79,7 @@
           <p>A magic survival server with its own spawn, economy, crates and 13 custom plugins.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Plugins">
         <a class="job-pic" href="/runeforgedvote" tabindex="-1" aria-hidden="true"><img src="/media/runeforgedvote/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/runeforgedvote">RuneForgedVote</a></h3>
@@ -78,7 +87,7 @@
           <p>Turns server votes into an event that everyone online takes part in.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Plugins">
         <a class="job-pic" href="/runeforgedrunes" tabindex="-1" aria-hidden="true"><img src="/media/runeforgedrunes/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/runeforgedrunes">RuneForgedRunes</a></h3>
@@ -86,7 +95,7 @@
           <p>Sixty collectible runes that add abilities to weapons, armour and tools.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Plugins">
         <a class="job-pic" href="/vortexdesk" tabindex="-1" aria-hidden="true"><img src="/media/vortexdesk/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/vortexdesk">VortexDesk</a></h3>
@@ -94,7 +103,7 @@
           <p>Manage your Minecraft server from a page in your browser.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Discord bots">
         <a class="job-pic" href="/vortexlabsbot" tabindex="-1" aria-hidden="true"><img src="/media/vortexlabsbot/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/vortexlabsbot">VortexLabs Bot</a></h3>
@@ -102,7 +111,7 @@
           <p>Orders, support tickets, moderation and giveaways for a Discord server.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Servers">
         <a class="job-pic" href="/grimstonediscordserver" tabindex="-1" aria-hidden="true"><img src="/media/grimstonediscordserver/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/grimstonediscordserver">Grimstone Network</a></h3>
@@ -110,7 +119,7 @@
           <p>A Halloween-themed Discord for a Minecraft network.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Servers">
         <a class="job-pic" href="/hermessurvival" tabindex="-1" aria-hidden="true"><img src="/media/hermessurvival/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/hermessurvival">Hermes Survival</a></h3>
@@ -118,7 +127,7 @@
           <p>A Discord for a survival server, with ranks and team voice rooms.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Plugins">
         <a class="job-pic" href="/bounties" tabindex="-1" aria-hidden="true"><img src="/media/bounties/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/bounties">Bounties</a></h3>
@@ -126,7 +135,7 @@
           <p>Players put an item on someone&#39;s head, and whoever kills them gets it.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Plugins">
         <a class="job-pic" href="/daily-rewards" tabindex="-1" aria-hidden="true"><img src="/media/daily-rewards/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/daily-rewards">Daily rewards</a></h3>
@@ -134,7 +143,7 @@
           <p>A seven-day reward menu that keeps count of the streak.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Plugins">
         <a class="job-pic" href="/duels" tabindex="-1" aria-hidden="true"><img src="/media/duels/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/duels">Duels</a></h3>
@@ -142,7 +151,7 @@
           <p>One against one fights with the same kit, and players keep their own items.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Plugins">
         <a class="job-pic" href="/crates" tabindex="-1" aria-hidden="true"><img src="/media/crates/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/crates">Crates</a></h3>
@@ -150,7 +159,7 @@
           <p>Crates with keys, a spinning menu and the real chance of every prize.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Plugins">
         <a class="job-pic" href="/boss-fights" tabindex="-1" aria-hidden="true"><img src="/media/boss-fights/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/boss-fights">Boss fights</a></h3>
@@ -158,7 +167,7 @@
           <p>A boss on a timer with three phases, a damage ranking and loot.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Discord bots">
         <a class="job-pic" href="/ticket-bot" tabindex="-1" aria-hidden="true"><img src="/media/ticket-bot/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/ticket-bot">Ticket bot</a></h3>
@@ -166,7 +175,7 @@
           <p>Private support tickets, with every conversation saved.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Discord bots" data-late hidden>
         <a class="job-pic" href="/application-bot" tabindex="-1" aria-hidden="true"><img src="/media/application-bot/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/application-bot">Staff application bot</a></h3>
@@ -174,7 +183,7 @@
           <p>A form for people who want to join the team, and two buttons for staff.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Discord bots" data-late hidden>
         <a class="job-pic" href="/giveaway-bot" tabindex="-1" aria-hidden="true"><img src="/media/giveaway-bot/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/giveaway-bot">Giveaway bot</a></h3>
@@ -182,7 +191,7 @@
           <p>Giveaways with a join button, a fair draw and rerolls.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Discord bots" data-late hidden>
         <a class="job-pic" href="/invite-tracker" tabindex="-1" aria-hidden="true"><img src="/media/invite-tracker/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/invite-tracker">Invite tracker</a></h3>
@@ -190,7 +199,7 @@
           <p>Shows who invited each new member and keeps a ranking.</p>
         </div>
       </article>
-      <article class="job">
+      <article class="job" data-kind="Discord bots" data-late hidden>
         <a class="job-pic" href="/server-status-bot" tabindex="-1" aria-hidden="true"><img src="/media/server-status-bot/cover.webp" alt="" loading="lazy"></a>
         <div class="job-text">
           <h3><a href="/server-status-bot">Server status bot</a></h3>
@@ -198,7 +207,248 @@
           <p>A Discord message that always shows if your Minecraft server is online.</p>
         </div>
       </article>
+      <article class="job" data-kind="Skins" data-late hidden>
+        <a class="job-pic" href="/lamplighter" tabindex="-1" aria-hidden="true"><img src="/media/lamplighter/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/lamplighter">Lamplighter</a></h3>
+          <p class="meta">Minecraft skin</p>
+          <p>A night watchman with a green coat, a mustard scarf and a small lit lantern on his belt.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Skins" data-late hidden>
+        <a class="job-pic" href="/reef-diver" tabindex="-1" aria-hidden="true"><img src="/media/reef-diver/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/reef-diver">Reef diver</a></h3>
+          <p class="meta">Minecraft skin</p>
+          <p>A diver in a teal suit with orange lines, coral hair and goggles pushed up on the forehead.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Skins" data-late hidden>
+        <a class="job-pic" href="/ember-guard" tabindex="-1" aria-hidden="true"><img src="/media/ember-guard/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/ember-guard">Ember guard</a></h3>
+          <p class="meta">Minecraft skin</p>
+          <p>A dark knight with copper trim, a torn red hood and a glow behind the visor.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Skins" data-late hidden>
+        <a class="job-pic" href="/frost-fisher" tabindex="-1" aria-hidden="true"><img src="/media/frost-fisher/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/frost-fisher">Frost fisher</a></h3>
+          <p class="meta">Minecraft skin</p>
+          <p>An old fisherman in a navy parka with a fur hood, red gloves and a fish on his belt.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Skins" data-late hidden>
+        <a class="job-pic" href="/moss-witch" tabindex="-1" aria-hidden="true"><img src="/media/moss-witch/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/moss-witch">Moss witch</a></h3>
+          <p class="meta">Minecraft skin</p>
+          <p>A forest witch with mossy hair, a purple dress and tiny mushrooms on her hat.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Skins" data-late hidden>
+        <a class="job-pic" href="/desert-courier" tabindex="-1" aria-hidden="true"><img src="/media/desert-courier/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/desert-courier">Desert courier</a></h3>
+          <p class="meta">Minecraft skin</p>
+          <p>A messenger with a blue head wrap, sand coloured clothes and a leather bag.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Skins" data-late hidden>
+        <a class="job-pic" href="/neon-mechanic" tabindex="-1" aria-hidden="true"><img src="/media/neon-mechanic/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/neon-mechanic">Neon mechanic</a></h3>
+          <p class="meta">Minecraft skin</p>
+          <p>A mechanic with purple hair, a cyan visor, a work vest and one metal arm.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Skins" data-late hidden>
+        <a class="job-pic" href="/royal-beekeeper" tabindex="-1" aria-hidden="true"><img src="/media/royal-beekeeper/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/royal-beekeeper">Royal beekeeper</a></h3>
+          <p class="meta">Minecraft skin</p>
+          <p>A beekeeper with a straw hat, a see-through veil and honey on the suit.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Skins" data-late hidden>
+        <a class="job-pic" href="/arcade-kid" tabindex="-1" aria-hidden="true"><img src="/media/arcade-kid/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/arcade-kid">Arcade kid</a></h3>
+          <p class="meta">Minecraft skin</p>
+          <p>A red hoodie, a cap and a game console printed on the front.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Skins" data-late hidden>
+        <a class="job-pic" href="/space-pilot" tabindex="-1" aria-hidden="true"><img src="/media/space-pilot/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/space-pilot">Space pilot</a></h3>
+          <p class="meta">Minecraft skin</p>
+          <p>A white space suit with orange stripes and a purple galaxy in the visor.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Texture packs" data-late hidden>
+        <a class="job-pic" href="/soft-meadow" tabindex="-1" aria-hidden="true"><img src="/media/soft-meadow/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/soft-meadow">Soft Meadow</a></h3>
+          <p class="meta">Texture pack, Minecraft 1.21.4</p>
+          <p>Warm, calm blocks for building villages and farms.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Texture packs" data-late hidden>
+        <a class="job-pic" href="/frostpeak" tabindex="-1" aria-hidden="true"><img src="/media/frostpeak/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/frostpeak">Frostpeak</a></h3>
+          <p class="meta">Texture pack, Minecraft 1.21.4</p>
+          <p>A winter pack with blue stone, fresh snow and frozen trees.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Texture packs" data-late hidden>
+        <a class="job-pic" href="/october" tabindex="-1" aria-hidden="true"><img src="/media/october/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/october">October</a></h3>
+          <p class="meta">Texture pack, Minecraft 1.21.4</p>
+          <p>Red leaves, old wood and carved pumpkins.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Texture packs" data-late hidden>
+        <a class="job-pic" href="/foundry" tabindex="-1" aria-hidden="true"><img src="/media/foundry/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/foundry">Foundry</a></h3>
+          <p class="meta">Texture pack, Minecraft 1.21.4</p>
+          <p>Riveted steel, copper pipes and warm lamps for factories.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Texture packs" data-late hidden>
+        <a class="job-pic" href="/gemcut" tabindex="-1" aria-hidden="true"><img src="/media/gemcut/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/gemcut">Gemcut</a></h3>
+          <p class="meta">Texture pack, Minecraft 1.21.4</p>
+          <p>Ores that each have their own shape, not only their own colour.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Texture packs" data-late hidden>
+        <a class="job-pic" href="/sakura-house" tabindex="-1" aria-hidden="true"><img src="/media/sakura-house/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/sakura-house">Sakura House</a></h3>
+          <p class="meta">Texture pack, Minecraft 1.21.4</p>
+          <p>Paper walls, dark beams, bamboo floors and pink blossom.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Texture packs" data-late hidden>
+        <a class="job-pic" href="/runeforge-tools" tabindex="-1" aria-hidden="true"><img src="/media/runeforge-tools/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/runeforge-tools">Runeforge Tools</a></h3>
+          <p class="meta">Texture pack, Minecraft 1.21.4</p>
+          <p>Curved blades and picks with a glowing rune in each tool.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Texture packs" data-late hidden>
+        <a class="job-pic" href="/tavern-food" tabindex="-1" aria-hidden="true"><img src="/media/tavern-food/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/tavern-food">Tavern Food</a></h3>
+          <p class="meta">Texture pack, Minecraft 1.21.4</p>
+          <p>Twelve food icons, from fresh bread to a honey jar.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Texture packs" data-late hidden>
+        <a class="job-pic" href="/chapel-glass" tabindex="-1" aria-hidden="true"><img src="/media/chapel-glass/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/chapel-glass">Chapel Glass</a></h3>
+          <p class="meta">Texture pack, Minecraft 1.21.4</p>
+          <p>All sixteen glass colours, with four different window patterns.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="Texture packs" data-late hidden>
+        <a class="job-pic" href="/night-interface" tabindex="-1" aria-hidden="true"><img src="/media/night-interface/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/night-interface">Night Interface</a></h3>
+          <p class="meta">Texture pack, Minecraft 1.21.4</p>
+          <p>Dark menus, hotbar, hearts and buttons for playing at night.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="3D models" data-late hidden>
+        <a class="job-pic" href="/market-stall" tabindex="-1" aria-hidden="true"><img src="/media/market-stall/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/market-stall">Market stall</a></h3>
+          <p class="meta">3D model</p>
+          <p>A wooden stall with a striped roof, fruit crates and coloured bottles.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="3D models" data-late hidden>
+        <a class="job-pic" href="/mushroom-snail" tabindex="-1" aria-hidden="true"><img src="/media/mushroom-snail/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/mushroom-snail">Mushroom snail</a></h3>
+          <p class="meta">3D model</p>
+          <p>A slow forest creature with a small mushroom garden on its shell.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="3D models" data-late hidden>
+        <a class="job-pic" href="/lantern-cart" tabindex="-1" aria-hidden="true"><img src="/media/lantern-cart/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/lantern-cart">Lantern cart</a></h3>
+          <p class="meta">3D model</p>
+          <p>A hand cart full of glowing lanterns in three colours.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="3D models" data-late hidden>
+        <a class="job-pic" href="/crystal-golem" tabindex="-1" aria-hidden="true"><img src="/media/crystal-golem/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/crystal-golem">Crystal golem</a></h3>
+          <p class="meta">3D model</p>
+          <p>A stone giant with blue crystals growing out of its back.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="3D models" data-late hidden>
+        <a class="job-pic" href="/dragon-hatchling" tabindex="-1" aria-hidden="true"><img src="/media/dragon-hatchling/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/dragon-hatchling">Dragon hatchling</a></h3>
+          <p class="meta">3D model</p>
+          <p>A baby dragon that has just come out of its egg.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="3D models" data-late hidden>
+        <a class="job-pic" href="/arcade-cabinet" tabindex="-1" aria-hidden="true"><img src="/media/arcade-cabinet/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/arcade-cabinet">Arcade cabinet</a></h3>
+          <p class="meta">3D model</p>
+          <p>An old game machine with a working look: screen, joystick and coin slots.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="3D models" data-late hidden>
+        <a class="job-pic" href="/brass-telescope" tabindex="-1" aria-hidden="true"><img src="/media/brass-telescope/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/brass-telescope">Brass telescope</a></h3>
+          <p class="meta">3D model</p>
+          <p>A copper and brass telescope on three wooden legs, next to a table with a star map.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="3D models" data-late hidden>
+        <a class="job-pic" href="/treasure-chest" tabindex="-1" aria-hidden="true"><img src="/media/treasure-chest/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/treasure-chest">Treasure chest</a></h3>
+          <p class="meta">3D model</p>
+          <p>An open chest full of coins and gems, with a red lining.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="3D models" data-late hidden>
+        <a class="job-pic" href="/clockwork-owl" tabindex="-1" aria-hidden="true"><img src="/media/clockwork-owl/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/clockwork-owl">Clockwork owl</a></h3>
+          <p class="meta">3D model</p>
+          <p>A copper owl with glass eyes, layered metal wings and a key in its back.</p>
+        </div>
+      </article>
+      <article class="job" data-kind="3D models" data-late hidden>
+        <a class="job-pic" href="/campfire-kettle" tabindex="-1" aria-hidden="true"><img src="/media/campfire-kettle/cover.webp" alt="" loading="lazy"></a>
+        <div class="job-text">
+          <h3><a href="/campfire-kettle">Campfire kettle</a></h3>
+          <p class="meta">3D model</p>
+          <p>A soup pot hanging over a fire, with a log to sit on.</p>
+        </div>
+      </article>
   </div>
+  <p class="actions"><button type="button" class="btn btn-plain" data-all>Show all 47 projects</button></p>
 </section>
 <section id="services" class="wrap band">
   <div class="split">

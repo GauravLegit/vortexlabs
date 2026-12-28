@@ -1674,6 +1674,1242 @@
         }
       ],
       "hidden": false
+    },
+    {
+      "id": "lamplighter",
+      "title": "Lamplighter",
+      "type": "Minecraft skin",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A night watchman with a green coat, a mustard scarf and a small lit lantern on his belt.",
+      "description": "The lantern is the brightest spot on the skin, so your eye goes there first. Loose hair, the open coat and the coat tails sit on the second skin layer, which gives them real depth.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews of the finished skin file.",
+      "cover": "media/lamplighter/cover.webp",
+      "photos": [
+        {
+          "src": "media/lamplighter/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/lamplighter/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "In a pose"
+        },
+        {
+          "src": "media/lamplighter/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "All four sides"
+        },
+        {
+          "src": "media/lamplighter/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/lamplighter/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Sitting"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "reef-diver",
+      "title": "Reef diver",
+      "type": "Minecraft skin",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A diver in a teal suit with orange lines, coral hair and goggles pushed up on the forehead.",
+      "description": "There is a full air tank on the back, a diving watch on one wrist, and orange trim on the fins. The goggles and the straps use the second layer.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews of the finished skin file.",
+      "cover": "media/reef-diver/cover.webp",
+      "photos": [
+        {
+          "src": "media/reef-diver/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/reef-diver/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "In a pose"
+        },
+        {
+          "src": "media/reef-diver/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "All four sides"
+        },
+        {
+          "src": "media/reef-diver/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/reef-diver/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Sitting"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "ember-guard",
+      "title": "Ember guard",
+      "type": "Minecraft skin",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A dark knight with copper trim, a torn red hood and a glow behind the visor.",
+      "description": "The armour is almost black, so the few orange pixels look hot. The cape hangs on the back in uneven strips instead of a straight edge.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews of the finished skin file.",
+      "cover": "media/ember-guard/cover.webp",
+      "photos": [
+        {
+          "src": "media/ember-guard/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/ember-guard/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "In a pose"
+        },
+        {
+          "src": "media/ember-guard/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "All four sides"
+        },
+        {
+          "src": "media/ember-guard/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/ember-guard/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Sitting"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "frost-fisher",
+      "title": "Frost fisher",
+      "type": "Minecraft skin",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "An old fisherman in a navy parka with a fur hood, red gloves and a fish on his belt.",
+      "description": "The fur goes all the way around the face and repeats on the cuffs and boots. Look at the side view for the fish.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews of the finished skin file.",
+      "cover": "media/frost-fisher/cover.webp",
+      "photos": [
+        {
+          "src": "media/frost-fisher/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/frost-fisher/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "In a pose"
+        },
+        {
+          "src": "media/frost-fisher/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "All four sides"
+        },
+        {
+          "src": "media/frost-fisher/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/frost-fisher/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Sitting"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "moss-witch",
+      "title": "Moss witch",
+      "type": "Minecraft skin",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A forest witch with mossy hair, a purple dress and tiny mushrooms on her hat.",
+      "description": "Moss grows over the collar, the cuffs and the hem, as if she sat still for a very long time.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews of the finished skin file.",
+      "cover": "media/moss-witch/cover.webp",
+      "photos": [
+        {
+          "src": "media/moss-witch/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/moss-witch/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "In a pose"
+        },
+        {
+          "src": "media/moss-witch/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "All four sides"
+        },
+        {
+          "src": "media/moss-witch/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/moss-witch/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Sitting"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "desert-courier",
+      "title": "Desert courier",
+      "type": "Minecraft skin",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A messenger with a blue head wrap, sand coloured clothes and a leather bag.",
+      "description": "The strap crosses the chest and joins the bag on the back, so the skin makes sense from every side.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews of the finished skin file.",
+      "cover": "media/desert-courier/cover.webp",
+      "photos": [
+        {
+          "src": "media/desert-courier/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/desert-courier/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "In a pose"
+        },
+        {
+          "src": "media/desert-courier/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "All four sides"
+        },
+        {
+          "src": "media/desert-courier/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/desert-courier/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Sitting"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "neon-mechanic",
+      "title": "Neon mechanic",
+      "type": "Minecraft skin",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A mechanic with purple hair, a cyan visor, a work vest and one metal arm.",
+      "description": "Only one arm is metal. That small difference makes the character easy to recognise from far away.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews of the finished skin file.",
+      "cover": "media/neon-mechanic/cover.webp",
+      "photos": [
+        {
+          "src": "media/neon-mechanic/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/neon-mechanic/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "In a pose"
+        },
+        {
+          "src": "media/neon-mechanic/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "All four sides"
+        },
+        {
+          "src": "media/neon-mechanic/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/neon-mechanic/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Sitting"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "royal-beekeeper",
+      "title": "Royal beekeeper",
+      "type": "Minecraft skin",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A beekeeper with a straw hat, a see-through veil and honey on the suit.",
+      "description": "The veil is a real net on the second layer, so you can see the hair behind it. The honeycomb on the chest is repeated on the back.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews of the finished skin file.",
+      "cover": "media/royal-beekeeper/cover.webp",
+      "photos": [
+        {
+          "src": "media/royal-beekeeper/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/royal-beekeeper/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "In a pose"
+        },
+        {
+          "src": "media/royal-beekeeper/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "All four sides"
+        },
+        {
+          "src": "media/royal-beekeeper/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/royal-beekeeper/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Sitting"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "arcade-kid",
+      "title": "Arcade kid",
+      "type": "Minecraft skin",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A red hoodie, a cap and a game console printed on the front.",
+      "description": "The controls are on the front pocket and the game screen is on the back. Worn jeans and striped shoes finish the look.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews of the finished skin file.",
+      "cover": "media/arcade-kid/cover.webp",
+      "photos": [
+        {
+          "src": "media/arcade-kid/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/arcade-kid/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "In a pose"
+        },
+        {
+          "src": "media/arcade-kid/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "All four sides"
+        },
+        {
+          "src": "media/arcade-kid/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/arcade-kid/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Sitting"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "space-pilot",
+      "title": "Space pilot",
+      "type": "Minecraft skin",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A white space suit with orange stripes and a purple galaxy in the visor.",
+      "description": "The visor goes from dark blue to pink like a reflection. The backpack, chest panel and helmet radio are all separate details.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews of the finished skin file.",
+      "cover": "media/space-pilot/cover.webp",
+      "photos": [
+        {
+          "src": "media/space-pilot/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/space-pilot/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "In a pose"
+        },
+        {
+          "src": "media/space-pilot/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "All four sides"
+        },
+        {
+          "src": "media/space-pilot/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/space-pilot/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Sitting"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "soft-meadow",
+      "title": "Soft Meadow",
+      "type": "Texture pack",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Warm, calm blocks for building villages and farms.",
+      "description": "Grass, dirt, stone, wood, bricks, sand and leaves, drawn to sit well next to each other. Small pebbles, knots and flowers keep large walls and fields from looking flat.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews made with the pack’s own textures.",
+      "cover": "media/soft-meadow/cover.webp",
+      "photos": [
+        {
+          "src": "media/soft-meadow/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Another angle"
+        },
+        {
+          "src": "media/soft-meadow/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/soft-meadow/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The blocks"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "frostpeak",
+      "title": "Frostpeak",
+      "type": "Texture pack",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A winter pack with blue stone, fresh snow and frozen trees.",
+      "description": "The grass becomes snow that hangs over the edge of each block, and the shadows are blue instead of black.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews made with the pack’s own textures.",
+      "cover": "media/frostpeak/cover.webp",
+      "photos": [
+        {
+          "src": "media/frostpeak/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Another angle"
+        },
+        {
+          "src": "media/frostpeak/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/frostpeak/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The blocks"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "october",
+      "title": "October",
+      "type": "Texture pack",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Red leaves, old wood and carved pumpkins.",
+      "description": "The pumpkin has its own face, and the leaves use five shades from dark red to yellow.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews made with the pack’s own textures.",
+      "cover": "media/october/cover.webp",
+      "photos": [
+        {
+          "src": "media/october/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Another angle"
+        },
+        {
+          "src": "media/october/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/october/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The blocks"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "foundry",
+      "title": "Foundry",
+      "type": "Texture pack",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Riveted steel, copper pipes and warm lamps for factories.",
+      "description": "Made for machine rooms and industrial bases. The warning stripes join from block to block.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews made with the pack’s own textures.",
+      "cover": "media/foundry/cover.webp",
+      "photos": [
+        {
+          "src": "media/foundry/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Another angle"
+        },
+        {
+          "src": "media/foundry/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/foundry/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The blocks"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "gemcut",
+      "title": "Gemcut",
+      "type": "Texture pack",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Ores that each have their own shape, not only their own colour.",
+      "description": "Emerald is a pointed shard, lapis is a cube, redstone looks like splinters. That also helps players who find colours hard to tell apart.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews made with the pack’s own textures.",
+      "cover": "media/gemcut/cover.webp",
+      "photos": [
+        {
+          "src": "media/gemcut/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Another angle"
+        },
+        {
+          "src": "media/gemcut/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/gemcut/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The blocks"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "sakura-house",
+      "title": "Sakura House",
+      "type": "Texture pack",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Paper walls, dark beams, bamboo floors and pink blossom.",
+      "description": "Wool becomes a paper screen and prismarine becomes roof tiles, so a Japanese house needs no extra blocks.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews made with the pack’s own textures.",
+      "cover": "media/sakura-house/cover.webp",
+      "photos": [
+        {
+          "src": "media/sakura-house/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Another angle"
+        },
+        {
+          "src": "media/sakura-house/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/sakura-house/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The blocks"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "runeforge-tools",
+      "title": "Runeforge Tools",
+      "type": "Texture pack",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Curved blades and picks with a glowing rune in each tool.",
+      "description": "Twenty tools in four materials. Every material has its own rune colour, so you can tell them apart in a full chest.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews made with the pack’s own textures.",
+      "cover": "media/runeforge-tools/cover.webp",
+      "photos": [
+        {
+          "src": "media/runeforge-tools/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The full set"
+        },
+        {
+          "src": "media/runeforge-tools/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Side by side"
+        },
+        {
+          "src": "media/runeforge-tools/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "tavern-food",
+      "title": "Tavern Food",
+      "type": "Texture pack",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Twelve food icons, from fresh bread to a honey jar.",
+      "description": "Each icon has a clear outline and one light source from the top left, so it stays readable at the small size used in the hotbar.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews made with the pack’s own textures.",
+      "cover": "media/tavern-food/cover.webp",
+      "photos": [
+        {
+          "src": "media/tavern-food/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "The full set"
+        },
+        {
+          "src": "media/tavern-food/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Side by side"
+        },
+        {
+          "src": "media/tavern-food/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "chapel-glass",
+      "title": "Chapel Glass",
+      "type": "Texture pack",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "All sixteen glass colours, with four different window patterns.",
+      "description": "The dark lead lines join between blocks, so a tall window looks like one piece of glass.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews made with the pack’s own textures. The stone around the windows is from my Frostpeak pack.",
+      "cover": "media/chapel-glass/cover.webp",
+      "photos": [
+        {
+          "src": "media/chapel-glass/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Another angle"
+        },
+        {
+          "src": "media/chapel-glass/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/chapel-glass/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "All sixteen colours"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "night-interface",
+      "title": "Night Interface",
+      "type": "Texture pack",
+      "version": "Minecraft 1.21.4",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "Dark menus, hotbar, hearts and buttons for playing at night.",
+      "description": "It covers the inventory, chests, the crafting table, the hotbar, health, hunger, experience and buttons. The yellow frame shows the selected item at a glance.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are 3D previews made with the pack’s own textures. The items in the menus are from my other packs.",
+      "cover": "media/night-interface/cover.webp",
+      "photos": [
+        {
+          "src": "media/night-interface/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Inventory"
+        },
+        {
+          "src": "media/night-interface/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "A large chest"
+        },
+        {
+          "src": "media/night-interface/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Hotbar, health and hunger"
+        },
+        {
+          "src": "media/night-interface/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Crafting table"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "market-stall",
+      "title": "Market stall",
+      "type": "3D model",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A wooden stall with a striped roof, fruit crates and coloured bottles.",
+      "description": "The back has shelves too, so it can stand in the middle of a market and be seen from every side.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are renders of the finished Blockbench model.",
+      "cover": "media/market-stall/cover.webp",
+      "photos": [
+        {
+          "src": "media/market-stall/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "From the other side"
+        },
+        {
+          "src": "media/market-stall/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/market-stall/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Back"
+        },
+        {
+          "src": "media/market-stall/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/market-stall/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Finished model and its frame"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "mushroom-snail",
+      "title": "Mushroom snail",
+      "type": "3D model",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A slow forest creature with a small mushroom garden on its shell.",
+      "description": "The body, shell and mushrooms are separate groups, ready to be animated.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are renders of the finished Blockbench model.",
+      "cover": "media/mushroom-snail/cover.webp",
+      "photos": [
+        {
+          "src": "media/mushroom-snail/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "From the other side"
+        },
+        {
+          "src": "media/mushroom-snail/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/mushroom-snail/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Back"
+        },
+        {
+          "src": "media/mushroom-snail/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/mushroom-snail/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Finished model and its frame"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "lantern-cart",
+      "title": "Lantern cart",
+      "type": "3D model",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A hand cart full of glowing lanterns in three colours.",
+      "description": "The wheels and lanterns are separate groups, so the wheels can turn and the lights can swing.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are renders of the finished Blockbench model.",
+      "cover": "media/lantern-cart/cover.webp",
+      "photos": [
+        {
+          "src": "media/lantern-cart/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "From the other side"
+        },
+        {
+          "src": "media/lantern-cart/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/lantern-cart/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Back"
+        },
+        {
+          "src": "media/lantern-cart/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/lantern-cart/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Finished model and its frame"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "crystal-golem",
+      "title": "Crystal golem",
+      "type": "3D model",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A stone giant with blue crystals growing out of its back.",
+      "description": "Heavy arms and a small head make it look strong. The moss shows how long it has been asleep.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are renders of the finished Blockbench model.",
+      "cover": "media/crystal-golem/cover.webp",
+      "photos": [
+        {
+          "src": "media/crystal-golem/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "From the other side"
+        },
+        {
+          "src": "media/crystal-golem/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/crystal-golem/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Back"
+        },
+        {
+          "src": "media/crystal-golem/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/crystal-golem/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Finished model and its frame"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "dragon-hatchling",
+      "title": "Dragon hatchling",
+      "type": "3D model",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A baby dragon that has just come out of its egg.",
+      "description": "It sits in the lower half of the broken shell, with loose pieces around it. The wings, head and arms can be moved.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are renders of the finished Blockbench model.",
+      "cover": "media/dragon-hatchling/cover.webp",
+      "photos": [
+        {
+          "src": "media/dragon-hatchling/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "From the other side"
+        },
+        {
+          "src": "media/dragon-hatchling/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/dragon-hatchling/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Back"
+        },
+        {
+          "src": "media/dragon-hatchling/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/dragon-hatchling/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Finished model and its frame"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "arcade-cabinet",
+      "title": "Arcade cabinet",
+      "type": "3D model",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "An old game machine with a working look: screen, joystick and coin slots.",
+      "description": "The light strips and the screen are made to glow. Good for a lobby or a minigame room.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are renders of the finished Blockbench model.",
+      "cover": "media/arcade-cabinet/cover.webp",
+      "photos": [
+        {
+          "src": "media/arcade-cabinet/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "From the other side"
+        },
+        {
+          "src": "media/arcade-cabinet/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/arcade-cabinet/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Back"
+        },
+        {
+          "src": "media/arcade-cabinet/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/arcade-cabinet/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Finished model and its frame"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "brass-telescope",
+      "title": "Brass telescope",
+      "type": "3D model",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A copper and brass telescope on three wooden legs, next to a table with a star map.",
+      "description": "The tube is one group, so it can point at any part of the sky.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are renders of the finished Blockbench model.",
+      "cover": "media/brass-telescope/cover.webp",
+      "photos": [
+        {
+          "src": "media/brass-telescope/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "From the other side"
+        },
+        {
+          "src": "media/brass-telescope/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/brass-telescope/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Back"
+        },
+        {
+          "src": "media/brass-telescope/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/brass-telescope/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Finished model and its frame"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "treasure-chest",
+      "title": "Treasure chest",
+      "type": "3D model",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "An open chest full of coins and gems, with a red lining.",
+      "description": "The coins are separate pieces placed at uneven angles, so the pile looks real. The lid is its own group and can close.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are renders of the finished Blockbench model.",
+      "cover": "media/treasure-chest/cover.webp",
+      "photos": [
+        {
+          "src": "media/treasure-chest/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "From the other side"
+        },
+        {
+          "src": "media/treasure-chest/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/treasure-chest/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Back"
+        },
+        {
+          "src": "media/treasure-chest/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/treasure-chest/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Finished model and its frame"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "clockwork-owl",
+      "title": "Clockwork owl",
+      "type": "3D model",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A copper owl with glass eyes, layered metal wings and a key in its back.",
+      "description": "The gears are visible in the chest. Turn it around to see the winding key.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are renders of the finished Blockbench model.",
+      "cover": "media/clockwork-owl/cover.webp",
+      "photos": [
+        {
+          "src": "media/clockwork-owl/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "From the other side"
+        },
+        {
+          "src": "media/clockwork-owl/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/clockwork-owl/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Back"
+        },
+        {
+          "src": "media/clockwork-owl/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/clockwork-owl/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Finished model and its frame"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "campfire-kettle",
+      "title": "Campfire kettle",
+      "type": "3D model",
+      "version": "",
+      "status": "",
+      "visibility": "public",
+      "links": [],
+      "summary": "A soup pot hanging over a fire, with a log to sit on.",
+      "description": "A small scene for camps, inns or spawn areas. The chain, the pot and the flames are separate groups.\n\nThis is my own project, not client work, and it was made with AI help. The pictures are renders of the finished Blockbench model.",
+      "cover": "media/campfire-kettle/cover.webp",
+      "photos": [
+        {
+          "src": "media/campfire-kettle/01.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "From the other side"
+        },
+        {
+          "src": "media/campfire-kettle/02.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Front"
+        },
+        {
+          "src": "media/campfire-kettle/03.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Back"
+        },
+        {
+          "src": "media/campfire-kettle/04.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Close up"
+        },
+        {
+          "src": "media/campfire-kettle/05.webp",
+          "w": 1600,
+          "h": 900,
+          "caption": "Finished model and its frame"
+        }
+      ],
+      "hidden": false
     }
   ],
   "services": [

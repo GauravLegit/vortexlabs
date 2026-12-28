@@ -104,8 +104,22 @@ ${o.body}
     return links.length ? `<ul class="links" aria-label="Links">${links.map((l) => `<li><a href="${esc(safeUrl(l.url))}" rel="noopener">${esc(l.title || l.url)}</a></li>`).join('')}</ul>` : '';
   }
 
-  function projectCard(p, lead) {
-    return `<article class="job${lead ? ' job-lead' : ''}">
+  // Buttons above the projects. A type that is not listed here gets its own button.
+  const GROUPS = { 'Server setup': 'Servers', 'Discord server': 'Servers', Plugin: 'Plugins', 'Discord bot': 'Discord bots', 'Minecraft skin': 'Skins', 'Texture pack': 'Texture packs', '3D model': '3D models' };
+  const group = (p) => GROUPS[p.type] || p.type || 'Other';
+  const FIRST_PROJECTS = 13;
+
+  function filters(projects) {
+    const names = [...new Set(projects.map(group))];
+    if (projects.length <= FIRST_PROJECTS || names.length < 2) return '';
+    return `<div class="filters" role="group" aria-label="Kind of work">
+    <button type="button" data-group="" aria-pressed="true">All <span>${projects.length}</span></button>${names.map((n) => `
+    <button type="button" data-group="${esc(n)}" aria-pressed="false">${esc(n)} <span>${projects.filter((p) => group(p) === n).length}</span></button>`).join('')}
+  </div>`;
+  }
+
+  function projectCard(p, lead, late) {
+    return `<article class="job${lead ? ' job-lead' : ''}" data-kind="${esc(group(p))}"${late ? ' data-late hidden' : ''}>
         <a class="job-pic" href="/${esc(p.id)}" tabindex="-1" aria-hidden="true">${p.cover ? img({ src: p.cover }, '', ' loading="lazy"') : ''}</a>
         <div class="job-text">
           <h3><a href="/${esc(p.id)}">${esc(p.title)}</a></h3>
@@ -140,9 +154,11 @@ ${o.body}
 </section>
 ${projects.length ? `<section id="work" class="wrap band">
   <h2>Work</h2>
+  ${filters(projects)}
   <div class="jobs">
-      ${projects.map((p, i) => projectCard(p, i === 0)).join('\n      ')}
-  </div>
+      ${projects.map((p, i) => projectCard(p, i === 0, filters(projects) && i >= FIRST_PROJECTS)).join('\n      ')}
+  </div>${filters(projects) ? `
+  <p class="actions"><button type="button" class="btn btn-plain" data-all>Show all ${projects.length} projects</button></p>` : ''}
 </section>` : ''}
 ${services.length ? `<section id="services" class="wrap band">
   <div class="split">
