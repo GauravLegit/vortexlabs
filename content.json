@@ -80,7 +80,7 @@
       "status": "",
       "summary": "A magic survival server with its own spawn, economy, crates and 13 custom plugins.",
       "description": "Players start on a floating island with a castle, a market and an altar for crates. The market has NPCs for the bank, the auction house, quests, runes and potions, and every one of them opens its own menu.\n\nThe server runs on two currencies, a bank that pays interest, player leaderboards and a vote event that the whole server takes part in. Thirteen custom plugins tie it together, including the rune and voting plugins shown on this site.",
-      "cover": "media/runeforged/cover.webp",
+      "cover": "media/runeforged/thumbnail.webp",
       "photos": [
         {
           "src": "media/runeforged/01.webp",
@@ -335,7 +335,7 @@
       "status": "",
       "summary": "Turns server votes into an event that everyone online takes part in.",
       "description": "Each vote adds a star to the Oracle at spawn. When the count reaches 50, chat goes quiet and players choose a faction: Ignis, Cryo, Terra or Aether. The winner gives the whole server its blessing, such as Strength or Speed.\n\nThen the stars fall. Players harvest the geodes they leave behind and use the pieces to craft around 40 special items, from a pickaxe that smelts ore to a staff that teleports you eight blocks.",
-      "cover": "media/runeforgedvote/cover.webp",
+      "cover": "media/runeforgedvote/thumbnail.webp",
       "photos": [
         {
           "src": "media/runeforgedvote/01.webp",
@@ -650,7 +650,7 @@
       "status": "",
       "summary": "Sixty collectible runes that add abilities to weapons, armour and tools.",
       "description": "Runes are sorted into six groups: combat, mining, farming, foraging, enchanting and sorcery. Each has a rarity, a success chance and the gear it works on, and players apply them at a Rune Forge.\n\nThe Vampire Rune can heal you when you land a hit. The Dragon Fly Rune lets you double jump. Runes you don't want can be salvaged.",
-      "cover": "media/runeforgedrunes/cover.webp",
+      "cover": "media/runeforgedrunes/thumbnail.webp",
       "photos": [
         {
           "src": "media/runeforgedrunes/01.webp",
@@ -846,7 +846,7 @@
       "status": "",
       "summary": "Orders, support tickets, moderation and giveaways for a Discord server.",
       "description": "This bot runs the VortexLabs Discord. Customers pick a service, see a price range and fill in an order form without leaving Discord. Support works the same way, with separate tickets for bugs, billing and reports.\n\nStaff get commands for warnings, timeouts, bans, giveaways and ticket stats. New members get a welcome message with buttons to the right channels.",
-      "cover": "media/vortexlabsbot/cover.webp",
+      "cover": "media/vortexlabsbot/thumbnail.webp",
       "photos": [
         {
           "src": "media/vortexlabsbot/01.webp",
@@ -933,7 +933,7 @@
       "status": "",
       "summary": "A Halloween-themed Discord for a Minecraft network.",
       "description": "Channels, roles and permissions set up from an empty server, with every section named to fit the theme. It includes welcome messages, a rules channel, tickets, a private staff area and security bots.",
-      "cover": "media/grimstonediscordserver/cover.webp",
+      "cover": "media/grimstonediscordserver/thumbnail.webp",
       "photos": [
         {
           "src": "media/grimstonediscordserver/01.webp",
@@ -984,7 +984,7 @@
       "status": "",
       "summary": "A Discord for a survival server, with ranks and team voice rooms.",
       "description": "Set up around how players actually group up: voice rooms for duos, trios and squads, a private area, and in-game ranks as Discord roles. Giveaways, welcome messages and rules are ready to use.",
-      "cover": "media/hermessurvival/cover.webp",
+      "cover": "media/hermessurvival/thumbnail.webp",
       "photos": [
         {
           "src": "media/hermessurvival/01.webp",
